@@ -1,55 +1,109 @@
 {
-  "generated_at": "2026-12-01T00:28:37.745535+00:00",
-  "date": "2026-12-01",
+  "generated_at": "2026-12-02T09:34:58.828620+00:00",
+  "date": "2026-12-02",
   "source_count": 45,
   "failed_sources": [
     "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
   ],
   "articles": [
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Myanmar: Wave of deadly air strikes a ‘wake-up call’ on ongoing military violence",
-      "url": "https://reliefweb.int/report/myanmar/myanmar-wave-deadly-air-strikes-wake-call-ongoing-military-violence",
-      "summary": "Country: Myanmar Source: Amnesty International Responding to several air strikes that reportedly killed more than 70 civilians in Myanmar over the past five days, Amnesty International Co-Regional Director Montse Ferrer said: “These sickening attacks, coming just over a week after the International Court of Justice (ICJ) found that Myanmar committed genocide against the Rohingya people in 2017 clearance operations, should serve as an urgent wake-up call about the military-inflicted violence that",
-      "published": "2026-11-30T14:29:36+00:00",
-      "score": 24
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Brazil: Latin America & The Caribbean Weekly Situation Update as of 27 November 2026",
-      "url": "https://reliefweb.int/report/brazil/latin-america-caribbean-weekly-situation-update-27-november-2026",
-      "summary": "Countries: Brazil, Ecuador, Guatemala, Haiti, Honduras Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. KEY FIGURES 4.9M people require health assistance in Haiti in 2026 176K people could face emergency-level food insecurity in Guatemala 25K people affected by severe storms in Rio Grande do Sul, Brazil HAITI: VIOLENCE & HEALTH An estimated 4.9 million people in Haiti need health assistance in 2026, as armed violence displaces communities a",
-      "published": "2026-11-30T15:01:57+00:00",
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "published": "2026-12-01T12:36:27+00:00",
       "score": 17
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
-      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider",
-      "published": "2026-11-30T17:53:41+00:00",
-      "score": 16
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "published": "2026-12-01T20:00:48+00:00",
+      "score": 15
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "summary": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. \"The platform and related projects have been permanently removed from open source communities such as GitHub,\" ThreatBook said in a",
-      "published": "2026-11-30T12:04:14+00:00",
-      "score": 16
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes",
+      "published": "2026-12-02T06:22:12+00:00",
+      "score": 15
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Briefing Note based on the August 20 United Nations Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator (ERC) and Humanitarian Coordinator (HC) in Ukraine meeting on Women's Rights Organizations, Kyiv, 2026",
-      "url": "https://reliefweb.int/report/ukraine/briefing-note-based-august-20-united-nations-under-secretary-general-humanitarian-affairs-and-emergency-relief-coordinator-erc-and-humanitarian-coordinator-hc-ukraine-meeting-womens-rights-organizations-kyiv-2026",
-      "summary": "Country: Ukraine Source: Ukraine Gender in Humanitarian Action Working Group Please refer to the attached file. During his trip to Ukraine, UN Under-Secretary-General for Humanitarian Affairs and Emergency Relief Coordinator Tom Fletcher requested to meet with Ukrainian women’s rights organizations and organizations working on gender-responsive humanitarian assistance to understand the impacts of recent funding cuts and the escalating humanitarian crisis on these groups and the communities they ",
-      "published": "2026-11-30T15:21:39+00:00",
+      "title": "World: Report on the expert process on: The Concept of Military Objective under International Humanitarian Law",
+      "url": "https://reliefweb.int/report/world/report-expert-process-concept-military-objective-under-international-humanitarian-law",
+      "summary": "Country: World Sources: International Committee of the Red Cross, University of Oxford Please refer to the attached file. This new report provides an account of debates that took place during two meetings of international experts, co-organized by the International Committee of the Red Cross (ICRC) and the Oxford Institute for Ethics, Law and Armed Conflict (ELAC), in Geneva, Switzerland (8–10 December 2025) and Oxford, United Kingdom (25–27 March 2026), as well as several online consultations. T",
+      "published": "2026-12-02T08:34:07+00:00",
       "score": 15
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+      "url": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+      "published": "2026-12-02T00:23:36+00:00",
+      "score": 14
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "China tested a new space-based weapon, Pentagon says",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "published": "2026-12-02T04:17:13+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+      "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US National Weather Service says some areas could get a month's worth of rain in just 24 hours.",
+      "published": "2026-12-01T20:00:58+00:00",
+      "score": 13
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+      "published": "2026-12-01T15:00:00+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+      "published": "2026-12-01T16:50:26+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan. In the tested setup, that code ran as root inside",
+      "published": "2026-12-01T10:23:27+00:00",
+      "score": 13
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: MSF EBOLA: MSF’s response to introduction of ChAdOx1 BDBV vaccine to Tumaini trial",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/msf-ebola-msfs-response-introduction-chadox1-bdbv-vaccine-tumaini-trial",
+      "summary": "Country: Democratic Republic of the Congo Source: Médecins Sans Frontières Geneva, 30 November 2026 - Launched in October 2026, the Tumaini trial aims to evaluate the efficacy, safety and immunogenicity of vaccines among people who have been in contact with cases of Bundibugyo virus disease. The trial is already evaluating Ervebo, with the addition of the ChAdOx1-BDBV-GP vaccine candidate announced today. Moderna’s mRNA-1469 vaccine candidate is expected to be added in early 2027. The trial is s",
+      "published": "2026-12-02T09:13:32+00:00",
+      "score": 13
     },
     {
       "source": "UN News",
@@ -58,177 +112,105 @@
       "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
       "summary": "A year after the Security Council endorsed a US-brokered plan to end the war in Gaza overseen by a US-led Board of Peace, Israel has cleared the first international troops to enter the enclave – but only to disarm Hamas. Strikes continue, aid remains restricted and more than a million people face winter living in tents.",
       "published": "2026-11-30T12:00:00+00:00",
-      "score": 14
+      "score": 12
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "GBV Referral Pathways for Adamawa, Borno and Yobe States, Nigeria (November, 2026)",
-      "url": "https://reliefweb.int/report/nigeria/gbv-referral-pathways-adamawa-borno-and-yobe-states-nigeria-november-2026",
-      "summary": "Country: Nigeria Sources: Gender Based Violence Area of Responsibility, Protection Cluster Please refer to the attached files. The GBV Referral Pathways for All LGAs in Adamawa, Borno and Yobe States provide a standardized guide to available Gender-Based Violence (GBV) services, enabling safe, timely, confidential, and survivor-centred referrals. The referral pathways identify service providers and focal points across four key thematic areas: Medical/Health Care (including Clinical Management of",
-      "published": "2026-11-30T15:53:47+00:00",
-      "score": 14
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Hubble Spots Sea of Stars",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+      "published": "2026-12-01T16:13:32+00:00",
+      "score": 12
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
-      "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
-      "published": "2026-11-30T12:00:00+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
+      "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate",
-      "published": "2026-11-30T15:16:38+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote",
-      "published": "2026-11-30T08:51:11+00:00",
-      "score": 13
-    },
-    {
-      "source": "Carbon Brief",
-      "category": "Umwelt",
-      "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
-      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
-      "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
-      "published": "2026-11-30T16:53:56+00:00",
-      "score": 13
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Viet Nam | Heatwave Early Action Protocol Final Report - 30 November 2026 (MAA51001)",
-      "url": "https://reliefweb.int/report/viet-nam/viet-nam-heatwave-early-action-protocol-final-report-30-november-2026-maa51001",
-      "summary": "Country: Viet Nam Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. SUMMARY OF THE EARLY ACTION PROTOCOL Back in April 2021 the IFRC Disaster Response Emergency Fund (DREF) allocated CHF 225,285 for the Viet Nam Red Cross Society (VNRC) to implement early actions to reduce heat-exhaustion symptoms among outdoor workers and people living in informal settlements through community cooling centres and buses, visits to informal settlements, pu",
-      "published": "2026-11-30T14:32:23+00:00",
-      "score": 13
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "What Spain's election means for Europe",
-      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-      "published": "2026-11-30T19:23:04+00:00",
-      "score": 12
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "published": "2026-11-30T22:03:24+00:00",
-      "score": 12
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
-      "published": "2026-11-30T15:42:06+00:00",
-      "score": 12
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Access is key to ending AIDS, UN warns, in call to action",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
-      "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
-      "published": "2026-11-30T12:00:00+00:00",
-      "score": 12
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Ukraine: Thousands of homes at risk of confiscation in occupied regions",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168897",
-      "summary": "Thousands of Ukrainians who fled their homes during the full-scale Russian invasion now face having their property confiscated illegally, UN human rights monitors said on Monday.",
-      "published": "2026-11-30T12:00:00+00:00",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
+      "published": "2026-12-01T10:25:16+00:00",
       "score": 12
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app, Honeygain, and Repocket, which pay for traffic routed through home internet",
-      "published": "2026-11-30T16:38:52+00:00",
+      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+      "published": "2026-12-01T09:37:01+00:00",
       "score": 12
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "summary": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reached remote code execution, they said in an",
-      "published": "2026-11-30T10:43:14+00:00",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+      "published": "2026-12-01T06:26:48+00:00",
       "score": 12
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "oPt: Gaza | UCPM and EU humanitarian aid response - DG ECHO Daily Map | 30/11/2026",
-      "url": "https://reliefweb.int/map/occupied-palestinian-territory/gaza-ucpm-and-eu-humanitarian-aid-response-dg-echo-daily-map-30112026",
-      "summary": "Country: occupied Palestinian territory Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-      "published": "2026-11-30T17:17:21+00:00",
+      "title": "Mid-term and seasonal flooding forecast for Ecuador (C3S, WMO, GHSL, GPCC, GPM, EMS GloFAS, JRC, ESRI) (ECHO Daily Flash of 2 December 2026)",
+      "url": "https://reliefweb.int/map/ecuador/mid-term-and-seasonal-flooding-forecast-ecuador-c3s-wmo-ghsl-gpcc-gpm-ems-glofas-jrc-esri-echo-daily-flash-2-december-2026",
+      "summary": "Country: Ecuador Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+      "published": "2026-12-02T09:17:28+00:00",
       "score": 12
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "DR Congo: RDC | Bulletin du Cluster Santé – Octobre 2026",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/rdc-bulletin-du-cluster-sante-octobre-2026",
-      "summary": "Country: Democratic Republic of the Congo Sources: Health Cluster, World Health Organization Please refer to the attached file. En République démocratique du Congo, les conflits armés, les déplacements de population et l’épidémie de maladie à virus Ebola (MVE) continuent de limiter l’accès aux soins essentiels, notamment en Ituri, au Nord-Kivu et au Sud-Kivu. En 2026, 12,6 millions de personnes ont besoin d’une assistance sanitaire et 5,4 millions sont ciblées par la réponse du Cluster Santé. De",
-      "published": "2026-11-30T15:47:48+00:00",
+      "title": "Cameroon: Cameroun: Extrême-Nord, Rapport de situation No 66 (juillet-septembre 2026)",
+      "url": "https://reliefweb.int/report/cameroon/cameroun-extreme-nord-rapport-de-situation-no-66-juillet-septembre-2026",
+      "summary": "Country: Cameroon Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Ce rapport a été produit par OCHA en collaboration avec les partenaires humanitaires. Il couvre la période du 1er juillet au 30 septembre 2026. FAITS SAILLANTS Plus de 13 000 personnes nouvellement déplacées internes identifiées entre juillet et septembre dans les départements du Mayo-Kani, Mayo-Tsanaga, Mayo-Danay et Logone et Chari. Les enlèvements ont plus que doublé par rapport",
+      "published": "2026-12-02T08:51:37+00:00",
       "score": 12
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Brazil: Latinoamérica y El Caribe Resumen de Situación Semanal al 27 de noviembre 2026",
-      "url": "https://reliefweb.int/report/brazil/latinoamerica-y-el-caribe-resumen-de-situacion-semanal-al-27-de-noviembre-2026",
-      "summary": "Countries: Brazil, Ecuador, Guatemala, Haiti, Honduras Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. CIFRAS CLAVE 4,9M personas necesitan asistencia en salud en Haití en 2026 176K personas podrían enfrentar inseguridad alimentaria de nivel Emergencia en Guatemala 25K personas afectadas por tormentas severas en Rio Grande do Sul, Brasil HAITÍ: VIOLENCIA Y SALUD Se estima que 4,9 millones de personas en Haití necesitan asistencia en salud ",
-      "published": "2026-11-30T15:00:03+00:00",
-      "score": 12
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Ukraine: Humanitarian Response and Funding Snapshot (October 2026) [EN/UK]",
-      "url": "https://reliefweb.int/report/ukraine/ukraine-humanitarian-response-and-funding-snapshot-october-2026-enuk",
-      "summary": "Country: Ukraine Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-11-30T13:44:38+00:00",
+      "title": "WFP Namibia Country Brief November 2026",
+      "url": "https://reliefweb.int/report/namibia/wfp-namibia-country-brief-november-2026",
+      "summary": "Country: Namibia Source: World Food Programme Please refer to the attached file. Accountability to Affected Populations (AAP): WFP maintains a toll-free hotline (14444) and dedicated feedback email (CFM.Namibia@wfp.org), enabling beneficiaries and communities to raise concerns, submit complaints and provide feedback on WFP assistance. Managed by monitoring staff, the system ensures feedback is recorded and addressed, informing improvements in programme quality, responsiveness and service deliver",
+      "published": "2026-12-02T07:31:33+00:00",
       "score": 12
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
-      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
-      "published": "2026-11-30T17:12:42+00:00",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "published": "2026-12-02T05:04:02+00:00",
       "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-      "published": "2026-11-30T19:37:09+00:00",
+      "title": "Chinese cuisine gains Unesco cultural heritage status",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+      "summary": "Techniques for making Lanzhou beef noodles, fermented tofu and steamed buns were part of China's submission.",
+      "published": "2026-12-02T08:23:26+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "published": "2026-12-01T17:47:29+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gz582ex6o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead.",
+      "published": "2026-12-02T02:37:27+00:00",
       "score": 11
     },
     {
@@ -237,178 +219,196 @@
       "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
       "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
       "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
-      "published": "2026-11-30T22:57:15+00:00",
+      "published": "2026-12-01T11:19:10+00:00",
       "score": 11
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "World’s deepest lake sends telltale climate signals as UN Water Conference nears",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168913",
+      "summary": "Thousands of miles from Siberia, visitors to UN Headquarters in New York are being drawn into the world of Lake Baikal – the deepest lake on Earth and home to roughly 20 per cent of the world’s lake freshwater.",
+      "published": "2026-12-01T12:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168905",
+      "summary": "UN human rights chief Volker Türk on Monday said he is appalled that Myanmar’s military rulers are continuing their campaign of violence, including dozens of deadly airstrikes, despite a ruling by the UN’s top court earlier this month that Myanmar had committed genocide.",
+      "published": "2026-11-30T12:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
+      "published": "2026-12-01T13:10:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+      "published": "2026-12-01T16:31:45+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+      "published": "2026-12-01T15:40:23+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+      "published": "2026-12-01T07:38:25+00:00",
+      "score": 11
+    },
+    {
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+      "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+      "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate… The post Climate change has made powerful El Niño ‘6.5 times more likely’ appeared first on Carbon Brief .",
+      "published": "2026-12-01T13:12:09+00:00",
+      "score": 11
+    },
+    {
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by… The post Q&A: What does right-wing victory in Spain mean for climate and energy? appeared first on Carbon Brief .",
+      "published": "2026-11-30T16:53:56+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the company.",
+      "published": "2026-12-02T04:45:43+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "India wants a bigger parliament – but who wins, who loses?",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+      "summary": "India's delimitation will redraw electoral boundaries and test the balance between population and federal fairness.",
+      "published": "2026-12-02T01:15:13+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Ugandan music legend Jose Chameleone dies aged 47",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+      "summary": "No official cause of death has been announced but the singer had been battling ill health in recent years.",
+      "published": "2026-12-02T09:25:26+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The man said he targeted the woman so that he would receive the death penalty.",
+      "published": "2026-12-02T07:19:41+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+      "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+      "published": "2026-12-01T22:32:29+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "published": "2026-12-01T17:24:49+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "California officials vote to strip John Wayne's name from airport",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+      "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+      "published": "2026-12-02T02:40:16+00:00",
+      "score": 10
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "Nearly 200 rescued from flooded retail park as rain sweeps across Scotland",
+      "title": "England's waste mountains are growing. Why are they so hard to stop?",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgljp7gezo?at_medium=RSS&at_campaign=rss",
+      "summary": "Why is fly-tipping so widespread - and will the government’s pledges to tackle it make any difference?",
+      "published": "2026-12-02T01:19:35+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Shoppers and staff rescued from flooded retail park",
+      "url": "https://www.bbc.co.uk/news/videos/c6rrgk550yn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Shoppers had to be rescued from Queens Drive Retail Park in Kilmarnock after severe flooding.",
+      "published": "2026-12-01T12:08:11+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
       "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss",
-      "summary": "Firefighters used inflatable boats to ferry dozens of people to safety after they were stranded at the Queen's Drive Retail Park in Kilmarnock.",
-      "published": "2026-11-30T22:53:20+00:00",
-      "score": 11
+      "summary": "Roads and rail remain disrupted across parts of Scotland after a day of torrential rain and flooding.",
+      "published": "2026-12-01T10:56:33+00:00",
+      "score": 10
     },
     {
       "source": "UN News",
       "category": "Geopolitik",
-      "title": "Digital tools fuel a new era of human trafficking, UN report reveals",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168900",
-      "summary": "Artificial intelligence and other emerging technology is bringing about a radical transformation in how human traffickers exploit and profit from their victims, the UN Office on Drugs and Crime (UNODC) said in a new report published on Monday.",
+      "title": "World News in Brief: Guterres condemns West Bank church attacks, first Ebola vaccine trial doses given, Yemen water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168914",
+      "summary": "UN Secretary-General António Guterres on Tuesday strongly condemned an arson attack by Israeli settlers on a church in the Palestinian village of Taybeh and a separate attack on another church near the village of Aboud, in the occupied West Bank.",
+      "published": "2026-12-01T12:00:00+00:00",
+      "score": 10
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Lebanon: UN's Türk urges accountability for Israel ‘crimes against humanity’",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168906",
+      "summary": "UN human rights chief Volker Türk issued an urgent call to Israel on Tuesday to allow displaced Lebanese to return to their homes in the country’s shattered south, alleging that their forced displacement and many other grave abuses likely amounted to crimes against humanity.",
+      "published": "2026-12-01T12:00:00+00:00",
+      "score": 10
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Access is key to ending AIDS, UN warns, in call to action",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168904",
+      "summary": "45 years since AIDS was first identified, the world has the science and tools to end it by 2030 – but funding cuts, inequality and discriminatory laws are threatening progress, UN leaders are warning, as World AIDS Day is marked on 1 December.",
       "published": "2026-11-30T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Swimming the Strait of Hormuz: Lewis Pugh on war’s overlooked environmental toll",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168881",
-      "summary": "Last week, endurance swimmer and ocean advocate Lewis Pugh completed a 15-kilometre swim across the Strait of Hormuz over three days to draw attention to the devastating environmental toll of this year’s conflict in the Middle East.",
-      "published": "2026-11-28T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
-      "published": "2026-11-30T10:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in",
-      "published": "2026-11-30T16:02:56+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "summary": "A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a",
-      "published": "2026-11-30T12:23:02+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An Erlang/OTP TLS client configured with full server authentication completes a",
-      "published": "2026-11-30T05:46:07+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
-      "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
-      "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
-      "published": "2026-11-30T15:46:43+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-      "published": "2026-11-30T18:41:40+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-      "published": "2026-11-30T10:07:27+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Flights delayed across US on one of busiest travel days of the year",
-      "url": "https://www.bbc.co.uk/news/articles/c6x29nl15n9po?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays.",
-      "published": "2026-11-30T01:28:40+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "‘Nuclear weapons do not make us safer’: Ban treaty holds first review amid rising risks",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168903",
-      "summary": "The first review conference of the treaty banning nuclear weapons opened at UN Headquarters in New York on Monday, with UN Secretary-General António Guterres warning that nuclear risks are rising and urging all countries that have yet to do so to ratify it.",
-      "published": "2026-11-30T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Yemen: WFP scales up emergency aid as conflict fuels hunger and displacement",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168898",
-      "summary": "The UN World Food Programme (WFP) is ramping up emergency food and nutrition assistance in three governorates in southern Yemen as escalating conflict drives up hunger and displacement, it said on Monday.",
-      "published": "2026-11-30T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-      "published": "2026-11-29T20:17:39+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-      "published": "2026-11-30T18:19:07+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-      "published": "2026-11-30T16:40:30+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
-      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter…",
-      "published": "2026-11-30T13:10:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
-      "published": "2026-11-28T08:08:11+00:00",
-      "score": 10
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveLotus. The activity is assessed to have comprised five intrusions in Thailand",
-      "published": "2026-11-27T16:36:11+00:00",
       "score": 10
     }
   ]
