@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T20:28:54.958558+00:00",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-17T17:22:31.107247+00:00",
+  "date": "2026-12-17",
   "source_count": 45,
   "failed_sources": [
     "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
@@ -9,56 +9,83 @@
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "South Sudan: Humanitarian Needs and Response Plan 2027 (Issued: December 2026)",
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-issued-december-2026",
-      "summary": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027 , up from 10 million in 2026. The 2027 Humanitarian Needs and Response Plan (HNRP) requires US$1.9 billion to reach 7.6 million people . Within this overall target, humanitarian partners have prioritized 6.3 million people faci",
-      "published": "2026-12-16T14:16:15+00:00",
-      "score": 22
+      "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
+      "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
+      "summary": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and disrupting essential services. UNICEF supported the admission of 107,079 children with severe acute malnutrition for treatment during September–October 2026. UNICEF-supported primary health care reached 436,872 women and child",
+      "published": "2026-12-17T15:29:19+00:00",
+      "score": 16
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Humanitarian needs rise in South Sudan as 11.7 million people require assistance in 2027",
-      "url": "https://reliefweb.int/report/south-sudan/humanitarian-needs-rise-south-sudan-117-million-people-require-assistance-2027",
-      "summary": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Juba, 16 December 2026 – The United Nations and humanitarian partners today launched South Sudan's 2027 Humanitarian Needs and Response Plan (HNRP) and Country Refugee Response Plan (CRRP), as the number of people requiring humanitarian assistance and protection is projected to rise to 11.7 million in 2027, up from 10 million in 2026. The HNRP seeks US$1.9 billion in total, incl",
-      "published": "2026-12-16T14:17:51+00:00",
-      "score": 20
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+      "published": "2026-12-17T12:00:00+00:00",
+      "score": 15
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "South Sudan Humanitarian Needs and Response Plan 2027 – At a Glance",
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-needs-and-response-plan-2027-glance",
-      "summary": "Countries: South Sudan, Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights An estimated 11.7 million people in South Sudan, including 652,000 refugees, will need humanitarian assistance and protection in 2027, a 17 per cent increase from 10 million in 2026. Armed conflict, displacement, drought, recurrent flooding, disease outbreaks and a prolonged economic crisis continue to undermine livelihoods and access to essential services. T",
-      "published": "2026-12-16T15:09:14+00:00",
-      "score": 19
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "published": "2026-12-17T14:49:19+00:00",
+      "score": 15
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Community-led resilience amid displacement: lessons from Lebanon | The Chronicles of Displacement",
-      "url": "https://reliefweb.int/report/lebanon/community-led-resilience-amid-displacement-lessons-lebanon-chronicles-displacement",
-      "summary": "Country: Lebanon Source: ODI - Humanitarian Practice Network The conflict in Lebanon has unfolded in devastating waves, beginning with the initial outbreak of hostilities in October 2023, followed by a massive resurgence of war in early 2026. Escalating hostilities triggered a severe humanitarian crisis, displacing over 1.2 million people across Lebanon . While many found temporary shelter or stayed with relatives, thousands were unable to return home as roughly 60 frontline villages in Southern",
-      "published": "2026-12-16T14:33:21+00:00",
-      "score": 19
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
+      "published": "2026-12-17T12:57:41+00:00",
+      "score": 15
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://reliefweb.int/report/bhutan/bhutan-certified-malaria-free-who",
-      "summary": "Country: Bhutan Source: World Health Organization The World Health Organization (WHO) has certified Bhutan as malaria-free, marking the culmination of six decades of sustained political commitment, effective public health measures and cross-border collaboration. The achievement marks a major public health milestone for the country, which reported nearly 40 000 cases at the height of its malaria burden in 1994. Bhutan recorded its last indigenous malaria case in November 2021. “For generations, m",
-      "published": "2026-12-16T14:28:51+00:00",
-      "score": 18
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
+      "published": "2026-12-17T12:40:00+00:00",
+      "score": 15
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Yemen: At a Crossroads: Renewed Conflict and Uncertainty, Fall 2026",
-      "url": "https://reliefweb.int/report/yemen/crossroads-renewed-conflict-and-uncertainty-fall-2026",
-      "summary": "Country: Yemen Source: World Bank Please refer to the attached file. Renewed Conflict Deepens Economic Strain in Yemen Washington, December 16, 2026 – Yemen’s economy remains under severe strain, with renewed conflict deepening the economic contraction and adding to longstanding pressures on businesses and households, according to the World Bank’s latest Yemen Economic Monitor. The Fall 2026 edition, “ At a Crossroads: Renewed Conflict and Uncertainty ,” estimates that national real GDP will con",
-      "published": "2026-12-16T14:37:59+00:00",
-      "score": 17
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+      "published": "2026-12-17T08:30:11+00:00",
+      "score": 15
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
+      "published": "2026-12-17T08:01:26+00:00",
+      "score": 15
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "published": "2026-12-17T11:20:14+00:00",
+      "score": 14
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "published": "2026-12-17T14:55:05+00:00",
+      "score": 14
     },
     {
       "source": "NASA Breaking News",
@@ -67,204 +94,105 @@
       "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
       "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
       "published": "2026-12-16T16:00:54+00:00",
-      "score": 16
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Sudan Humanitarian Fund (SHF) US Award Second Tranche",
-      "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-us-award-second-tranche",
-      "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. The Sudan Humanitarian Fund thanks the United States for its generous contribution to the Fund. This dashboard shows how the US$175.0 million Second US Award was used: US$100.0 million through RA4 to keep core pipelines of food, health and WASH supplies flowing, and US$70.2 million through RA5 to bring multisectoral services to the localities with the greatest needs. From Darfu",
-      "published": "2026-12-16T13:45:35+00:00",
-      "score": 16
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-      "published": "2026-12-16T05:46:48+00:00",
-      "score": 15
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "HAITI: Violence and displacement in the communes of Port-au-Prince and Carrefour Flash Update No. 2 As of 15 December 2026",
-      "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. HIGHLIGHTS More than 30,000 people have been displaced byarmed violence in Carrefour and Port-au-Prince since30 November, according to a partial count by the International Organization for Migration (IOM). The Directorate General of Civil Protection (DGPC) andthe Economic and Social Assistance Fund (FAES) areorganizing transport for displaced people to othercommunes in Ouest departmen",
-      "published": "2026-12-16T16:47:09+00:00",
-      "score": 15
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Lebanon Response Plan: Storm Response Situation Update - December 2026",
-      "url": "https://reliefweb.int/report/lebanon/lebanon-response-plan-storm-response-situation-update-december-2026",
-      "summary": "Country: Lebanon Source: UN High Commissioner for Refugees Please refer to the attached file. GENERAL SITURATION Unlike previous winter seasons, which were marked by a delayed onset of rainfall, the 2026–2027 season witnessed its first significant storm in early December. Successive low-pressure systems brought heavy rainfall, thunderstorms, strong winds, snowfall at higher elevations and declining temperatures. These conditions heightened the risks of localized flooding, shelter damage, ice for",
-      "published": "2026-12-16T13:03:22+00:00",
-      "score": 15
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169006",
-      "summary": "Libya’s long-stalled path to elections opened up in August, when rival blocs signed a UN-brokered deal for presidential and parliamentary polls under a unified government within two years. The country’s de facto upper house of parliament – The High Council of State – initially rejected it, but ambassadors heard Tuesday in New York that more than half its members have now signed on. Meanwhile insecurity, smuggling and soaring prices are fuelling public anger.",
-      "published": "2026-12-15T12:00:00+00:00",
       "score": 14
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-      "published": "2026-12-16T15:16:11+00:00",
-      "score": 14
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-      "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-      "published": "2026-12-16T07:14:09+00:00",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+      "published": "2026-12-17T07:14:15+00:00",
       "score": 14
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "published": "2026-12-16T14:22:58+00:00",
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
+      "published": "2026-12-17T10:12:48+00:00",
       "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
-      "published": "2026-12-16T18:49:03+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement",
-      "published": "2026-12-16T12:54:08+00:00",
-      "score": 13
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Charting a comeback for one of Scotland's rarest birds",
-      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
-      "published": "2026-12-16T16:45:38+00:00",
-      "score": 12
     },
     {
       "source": "NASA Breaking News",
       "category": "Wissenschaft",
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "summary": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
-      "published": "2026-12-16T00:30:35+00:00",
-      "score": 12
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
+      "published": "2026-12-17T16:52:46+00:00",
+      "score": 13
     },
     {
       "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
-      "published": "2026-12-16T14:10:00+00:00",
-      "score": 12
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
+      "published": "2026-12-17T13:10:00+00:00",
+      "score": 13
     },
     {
       "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "published": "2026-12-16T13:00:00+00:00",
-      "score": 12
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
+      "published": "2026-12-17T11:00:00+00:00",
+      "score": 13
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "published": "2026-12-17T09:40:09+00:00",
+      "score": 13
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-      "published": "2026-12-16T19:26:51+00:00",
-      "score": 12
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-      "published": "2026-12-16T17:00:55+00:00",
-      "score": 12
+      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
+      "published": "2026-12-17T08:36:28+00:00",
+      "score": 13
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Mozambique: Linha Verde 1458 Novembro | November 2026 [PT]",
-      "url": "https://reliefweb.int/report/mozambique/linha-verde-1458-novembro-november-2026-pt",
-      "summary": "Country: Mozambique Source: World Food Programme Please refer to the attached Infographic. Em Novembro, a Linha Verde 1458 recebeu 13,729 chamadas, das quais 878 foram casos relevantes, isto é, relacionados com assistência humanitária e de desenvolvimento. As chamadas foram provenientes de 11 províncias e 91 distritos de Moçambique. Em linha com a tendência observada nos meses anteriores, a região norte registou o maior número de casos (54%), seguida pela região sul (24%) e região centro (22%). ",
-      "published": "2026-12-16T14:13:07+00:00",
-      "score": 12
+      "title": "WFP Kenya Country Brief, November 2026",
+      "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
+      "summary": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but the short rains started late and fell unevenly. This limited the recovery of pasture and water resources and affecting pastoral livelihoods. Localized flooding occurred in parts of Tana River basin with livestock losses r",
+      "published": "2026-12-17T14:09:51+00:00",
+      "score": 13
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "IOM Libya: Migrant report round 64, July – September 2026",
-      "url": "https://reliefweb.int/report/libya/iom-libya-migrant-report-round-64-july-september-2026",
-      "summary": "Country: Libya Source: International Organization for Migration Please refer to the attached file. During the July–September 2026 reporting period (Round 64), the International Organization for Migration’s (IOM) Displacement Tracking Matrix (DTM) identified 962,920 migrants across 100 municipalities and 641 communities in Libya. This represents a 1.4 per cent increase in migrant and refugee presence in comparison to Round 63, where 950,004 migrants were identified. This coincides with a steady i",
-      "published": "2026-12-16T13:51:22+00:00",
+      "title": "WFP Libya Country Brief, November 2026",
+      "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
+      "summary": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD 101,536 cash transferred in October USD 119,645 commodity vouchervalue in September and October USD 9.1m (November 2026 – April 2027) net funding requirements KEY HIGHLIGHTS In September, WFP resumed assistance to Sudane",
+      "published": "2026-12-17T15:30:21+00:00",
       "score": 12
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "published": "2026-12-16T16:54:50+00:00",
+      "title": "Former fighter pilot extradited from Australia to face charges in US",
+      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
+      "published": "2026-12-17T06:05:08+00:00",
       "score": 11
     },
     {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-      "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-      "summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years.",
-      "published": "2026-12-16T13:27:46+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "published": "2026-12-16T16:02:12+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The US court did not name the officials involved and no-one in Ghana has been charged over the matter.",
-      "published": "2026-12-16T15:46:04+00:00",
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "2026 will be UK's hottest year on record",
+      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+      "published": "2026-12-17T07:12:25+00:00",
       "score": 11
     },
     {
@@ -279,37 +207,19 @@
     {
       "source": "UN News",
       "category": "Geopolitik",
-      "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169015",
-      "summary": "War is being normalized and international cooperation is in retreat, Secretary-General António Guterres said on Wednesday, looking back on what he called a “decade of extremes” during his final press conference in New York.",
-      "published": "2026-12-16T12:00:00+00:00",
+      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
+      "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
+      "published": "2026-12-17T12:00:00+00:00",
       "score": 11
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Security Council LIVE: How do we make peace last?",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169013",
-      "summary": "Wars appear to be escalating in every region of the world, affecting millions as efforts continue to establish lasting peace agreements. The UN Security Council under the gavel of Liberia – which knows all too well the horror of unchecked war – is holding an open debate Tuesday to discuss how best to make peace last.",
-      "published": "2026-12-16T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Ukraine: War and cold forced nearly 4 million to flee",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169012",
-      "summary": "Nearly four million people in Ukraine were forced from their homes over the past year, and without urgent action millions more could be displaced as cold and power cuts take hold, Amy Pope, head of the International Organization for Migration (IOM), warned during her visit to the country.",
-      "published": "2026-12-16T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169007",
-      "summary": "Russia forced its school curriculum – including patriotic and military education – on Ukrainian children in occupied areas of the country, committing the crime against humanity of persecution, an independent UN inquiry said on Tuesday.",
-      "published": "2026-12-15T12:00:00+00:00",
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+      "published": "2026-12-16T21:08:26+00:00",
       "score": 11
     },
     {
@@ -324,91 +234,181 @@
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts",
-      "published": "2026-12-16T16:56:17+00:00",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
+      "published": "2026-12-17T14:24:20+00:00",
       "score": 11
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
-      "published": "2026-12-16T10:24:02+00:00",
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
+      "published": "2026-12-17T13:51:19+00:00",
       "score": 11
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
-      "published": "2026-12-16T06:26:32+00:00",
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
+      "published": "2026-12-17T11:30:39+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
+      "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
+      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-17T16:18:39+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
+      "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-17T14:13:50+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:11:29+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:09:57+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:08:28+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:07:09+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:05:25+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
+      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
+      "published": "2026-12-17T14:03:22+00:00",
       "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
-      "published": "2026-12-16T14:21:56+00:00",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "published": "2026-12-17T15:55:52+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death",
-      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-      "published": "2026-12-16T19:26:16+00:00",
+      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "published": "2026-12-17T16:38:34+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Florida couple charged after pet raccoon kills baby at nursery",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police allege the raccoon, which will be euthanised, was left \"free to roam\" at the home-operated nursery.",
-      "published": "2026-12-16T17:46:06+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The star faces accusations from child actors he worked with on TV series The Cleaning Lady. He denies any wrongdoing.",
-      "published": "2026-12-16T18:10:29+00:00",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "published": "2026-12-17T14:42:20+00:00",
       "score": 10
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "url": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
-      "published": "2026-12-16T06:21:05+00:00",
+      "title": "2026 expected to be UK's warmest year on record, Met Office says",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "published": "2026-12-17T00:51:09+00:00",
       "score": 10
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-      "url": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-      "published": "2026-12-14T01:09:17+00:00",
+      "title": "Charting a comeback for one of Scotland's rarest birds",
+      "url": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+      "published": "2026-12-16T16:45:38+00:00",
       "score": 10
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Bhutan certified malaria-free by WHO",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "summary": "Bhutan has been certified malaria-free by the World Health Organization (WHO), which on Wednesday hailed the country's decades-long commitment to tackling the potentially deadly disease.",
-      "published": "2026-12-16T12:00:00+00:00",
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+      "published": "2026-12-16T23:03:19+00:00",
+      "score": 10
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
+      "published": "2026-12-16T14:10:00+00:00",
+      "score": 10
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "published": "2026-12-16T13:00:00+00:00",
+      "score": 10
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "published": "2026-12-15T08:24:23+00:00",
       "score": 10
     }
   ]
