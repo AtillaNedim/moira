@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:22:31.107247+00:00",
-  "date": "2026-12-17",
+  "generated_at": "2026-12-18T16:58:45.839680+00:00",
+  "date": "2026-12-18",
   "source_count": 45,
   "failed_sources": [
     "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
@@ -9,119 +9,218 @@
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "UNICEF Ethiopia Situation Report No. 5 (September - October 2026)",
-      "url": "https://reliefweb.int/report/ethiopia/unicef-ethiopia-situation-report-no-5-september-october-2026",
-      "summary": "Country: Ethiopia Source: UN Children's Fund Please refer to the attached file. Highlights Hostilities escalated across northern Ethiopia from late September, and conflict around Moyale from mid-October displaced large numbers of people, restricting humanitarian access and disrupting essential services. UNICEF supported the admission of 107,079 children with severe acute malnutrition for treatment during September–October 2026. UNICEF-supported primary health care reached 436,872 women and child",
-      "published": "2026-12-17T15:29:19+00:00",
-      "score": 16
+      "title": "Nearly 400,000 people displaced as Yemen crisis deepens, with families sleeping in the open and children going hungry, warns action for humanity",
+      "url": "https://reliefweb.int/report/yemen/nearly-400000-people-displaced-yemen-crisis-deepens-families-sleeping-open-and-children-going-hungry-warns-action-humanity",
+      "summary": "Country: Yemen Source: Action for Humanity Action For Humanity, one of the leading agencies operating and a Humanitarian Country Team member in Yemen, warns that displacement has risen sharply as its teams uncover worsening conditions in camps, with families lacking shelter, food, clean water and healthcare. Action For Humanity is warning of a rapidly deteriorating humanitarian emergency in Yemen, as continued fighting across western and southern frontlines forces more families from their homes ",
+      "published": "2026-12-18T14:43:17+00:00",
+      "score": 19
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Johanniter launch humanitarian assistance project in Mozambique’s Cabo Delgado as El Niño intensifies risks",
+      "url": "https://reliefweb.int/report/mozambique/johanniter-launch-humanitarian-assistance-project-mozambiques-cabo-delgado-el-nino-intensifies-risks",
+      "summary": "Country: Mozambique Source: Johanniter-Unfall-Hilfe Please refer to the attached file. Together with Associação h2n and Ayuda en Acción, Johanniter deliver integrated lifesaving assistance and strengthen community resilience. El Niño is increasing the risk of heavy rainfall and flooding in northern Mozambique as well as droughts in the south of the country. In Cabo Delgado, these climate-related risks are adding to the consequences of prolonged ongoing armed conflict, displacement and disrupted ",
+      "published": "2026-12-18T14:32:14+00:00",
+      "score": 19
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: Crisis Analysis Team - Monthly Displacement Report - Eastern DRC | November 2026",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-monthly-displacement-report-eastern-drc-november-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Key trend highlights for November : Armed conflict and the deteriorating security situation remain the main drivers of displacement in eastern DRC. Clashes between the FRN and the FARDC, supported by the Wazalendo, clashes between the CRP and the FARDC, and attacks attributed to the ADF and the Mai-Mai Kata Katanga have continued to cause significant population movements. South Kivu is the main sourc",
+      "published": "2026-12-18T15:19:13+00:00",
+      "score": 17
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "published": "2026-12-18T15:16:26+00:00",
+      "score": 14
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \"",
+      "published": "2026-12-18T05:21:43+00:00",
+      "score": 14
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "South Sudan: Multi-cluster advocacy: Saving lives in 2027 means doing things differently",
+      "url": "https://reliefweb.int/report/south-sudan/multi-cluster-advocacy-saving-lives-2027-means-doing-things-differently",
+      "summary": "Country: South Sudan Source: Nutrition Cluster Please refer to the attached file. KEY MESSAGES Needs are rising as funding falls. In 2027, 8.7 million people will need food security and livelihoods assistance, 9.2 million health assistance, 9.08 million WASH assistance and 5.9 million nutrition support. With the four clusters funded at only one third to one half of their requirements in 2026, the situation will become even more severe. Needs overlap in most areas. People's needs are multi-dimens",
+      "published": "2026-12-18T14:44:23+00:00",
+      "score": 14
     },
     {
       "source": "UN News",
       "category": "Geopolitik",
       "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 10 others in the Golan, the Security Council meets on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
+      "summary": "A day after an Israeli strike killed four UN peacekeepers and injured 11 others in the Golan, the Security Council met on Thursday to discuss the UN force that has watched over the Israel-Syria ceasefire since 1974, patrolling a designated buffer zone. Members will then turn to Israel’s occupation of Palestinian territory as families in Gaza shelter in flooded tents and settler violence continues in the West Bank.",
       "published": "2026-12-17T12:00:00+00:00",
-      "score": 15
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "published": "2026-12-17T14:49:19+00:00",
-      "score": 15
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-      "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-      "published": "2026-12-17T12:57:41+00:00",
-      "score": 15
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-      "published": "2026-12-17T12:40:00+00:00",
-      "score": 15
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. The activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-      "published": "2026-12-17T08:30:11+00:00",
-      "score": 15
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \"The incident that",
-      "published": "2026-12-17T08:01:26+00:00",
-      "score": 15
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
-      "published": "2026-12-17T11:20:14+00:00",
-      "score": 14
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "published": "2026-12-17T14:55:05+00:00",
-      "score": 14
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
-      "published": "2026-12-16T16:00:54+00:00",
-      "score": 14
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "published": "2026-12-17T07:14:15+00:00",
-      "score": 14
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg229jekv9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years.",
-      "published": "2026-12-17T10:12:48+00:00",
       "score": 13
     },
     {
       "source": "NASA Breaking News",
       "category": "Wissenschaft",
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "summary": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars. […]",
-      "published": "2026-12-17T16:52:46+00:00",
+      "title": "ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/",
+      "summary": "Dakota LabineThinkOrbital Incorporated ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded […]",
+      "published": "2026-12-18T15:20:37+00:00",
       "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+      "published": "2026-12-18T11:13:35+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "published": "2026-12-18T08:56:08+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on",
+      "published": "2026-12-18T06:04:58+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+      "published": "2026-12-18T06:00:54+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+      "published": "2026-12-17T18:55:47+00:00",
+      "score": 13
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
+      "published": "2026-12-18T15:42:24+00:00",
+      "score": 12
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "summary": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is […]",
+      "published": "2026-12-18T15:27:54+00:00",
+      "score": 12
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "summary": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. […]",
+      "published": "2026-12-18T15:22:33+00:00",
+      "score": 12
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+      "published": "2026-12-18T05:18:19+00:00",
+      "score": 12
+    },
+    {
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+      "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”… The post Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature appeared first on Carbon Brief .",
+      "published": "2026-12-17T17:56:27+00:00",
+      "score": 12
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Paraguay | Recent floods - DG ECHO Daily Map | 18/12/2026",
+      "url": "https://reliefweb.int/map/paraguay/paraguay-recent-floods-dg-echo-daily-map-18122026",
+      "summary": "Country: Paraguay Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+      "published": "2026-12-18T15:17:26+00:00",
+      "score": 12
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: Crisis Analysis Team - Rapport mensuel sur les déplacements – Est de la RDC | Novembre 2026",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/crisis-analysis-team-rapport-mensuel-sur-les-deplacements-est-de-la-rdc-novembre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: Mercy Corps Please refer to the attached file. Points saillants des tendances pour le mois de novembre Les conflits armés et la dégradation de la situation sécuritaire demeurent les principaux facteurs de déplacement dans l’Est de la RDC. Les affrontements entre FRN et les FARDC appuyées par les Wazalendo, les affrontements entre la CRP et les FARDC ainsi que les attaques attribuées à l’ADF et aux Maï-Maï Kata Katanga ont continué de provoquer d’",
+      "published": "2026-12-18T14:53:50+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "published": "2026-12-18T12:34:50+00:00",
+      "score": 11
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "summary": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing […]",
+      "published": "2026-12-18T15:22:51+00:00",
+      "score": 11
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Hybrid Observatory for Earthlike Exoplanets (HOEE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/",
+      "summary": "John MatherNASA Goddard Space Flight Center The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to […]",
+      "published": "2026-12-18T15:21:17+00:00",
+      "score": 11
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to…",
+      "published": "2026-12-18T10:00:00+00:00",
+      "score": 11
     },
     {
       "source": "MIT Technology Review",
@@ -130,7 +229,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
       "published": "2026-12-17T13:10:00+00:00",
-      "score": 13
+      "score": 11
     },
     {
       "source": "MIT Technology Review",
@@ -139,7 +238,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
       "published": "2026-12-17T11:00:00+00:00",
-      "score": 13
+      "score": 11
     },
     {
       "source": "MIT Technology Review",
@@ -148,222 +247,114 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
       "published": "2026-12-17T09:40:09+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" The flaw, tracked",
-      "published": "2026-12-17T08:36:28+00:00",
-      "score": 13
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "WFP Kenya Country Brief, November 2026",
-      "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0",
-      "summary": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on vulnerable households. Earlier forecasts had projected above-average rainfall, but the short rains started late and fell unevenly. This limited the recovery of pasture and water resources and affecting pastoral livelihoods. Localized flooding occurred in parts of Tana River basin with livestock losses r",
-      "published": "2026-12-17T14:09:51+00:00",
-      "score": 13
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "WFP Libya Country Brief, November 2026",
-      "url": "https://reliefweb.int/report/libya/wfp-libya-country-brief-november-2026",
-      "summary": "Country: Libya Source: World Food Programme Please refer to the attached file. IN NUMBERS 53,516 people assisted in September 58,997 people assisted in October 446 mt food distributed in September 448.5 mt food distributed in October USD 100,983 cash transferred in September USD 101,536 cash transferred in October USD 119,645 commodity vouchervalue in September and October USD 9.1m (November 2026 – April 2027) net funding requirements KEY HIGHLIGHTS In September, WFP resumed assistance to Sudane",
-      "published": "2026-12-17T15:30:21+00:00",
-      "score": 12
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Former fighter pilot extradited from Australia to face charges in US",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "published": "2026-12-17T06:05:08+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "2026 will be UK's hottest year on record",
-      "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
-      "published": "2026-12-17T07:12:25+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Europe votes to develop independent astronaut programme",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
-      "published": "2026-12-15T16:49:01+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169020",
-      "summary": "Civilians living under siege in Yemen’s Taiz City are on the brink of a humanitarian catastrophe, with one million people effectively trapped in a war zone, UN human rights chief Volker Türk warned on Thursday.",
-      "published": "2026-12-17T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "summary": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
-      "published": "2026-12-16T21:08:26+00:00",
-      "score": 11
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "url": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "summary": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
-      "published": "2026-12-16T18:53:01+00:00",
       "score": 11
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-      "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are",
-      "published": "2026-12-17T14:24:20+00:00",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "published": "2026-12-18T12:02:23+00:00",
       "score": 11
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells",
-      "published": "2026-12-17T13:51:19+00:00",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "published": "2026-12-18T11:37:38+00:00",
       "score": 11
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-      "published": "2026-12-17T11:30:39+00:00",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "published": "2026-12-18T11:25:19+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "published": "2026-12-18T05:21:26+00:00",
+      "score": 11
+    },
+    {
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+      "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The… The post What the Democratic Republic of the Congo’s 2035 climate pledge means for forests appeared first on Carbon Brief .",
+      "published": "2026-12-18T12:10:52+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Yemen Minimum Expenditure Basket (MEB) and Multipurpose Cash Assistance (MPCA) Transfer Value Update for Encircled Ta’iz - December 2026 Summary Note (Effective immediately; transition until 31 December 2026)",
-      "url": "https://reliefweb.int/report/yemen/yemen-minimum-expenditure-basket-meb-and-multipurpose-cash-assistance-mpca-transfer-value-update-encircled-taiz-december-2026-summary-note-effective-immediately-transition-until-31-december-2026",
-      "summary": "Country: Yemen Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-12-17T16:18:39+00:00",
+      "title": "Haiti: Haïti - ETT 116 : Suivi des réponses humanitaires suite aux déplacements liés aux violences armées à Port-au-Prince (Département de l'Ouest)",
+      "url": "https://reliefweb.int/report/haiti/haiti-ett-116-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-port-au-prince-departement-de-louest",
+      "summary": "Country: Haiti Sources: CCCM Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. Ce rapport donne un aperçu des interventions humanitaires planifiées et en cours en réponse aux déplacements provoqués par les violences armées survenues depuis le 16 novembre 2026 dans la commune de Port-au-Prince (département de l’Ouest), principalement dans les quartiers de Bas Martissant et de Cité de l’Éternel (3e section Martissant) et de Village de Dieu (1re section Turgeau",
+      "published": "2026-12-18T16:30:24+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-      "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-12-17T14:13:50+00:00",
+      "title": "DR Congo: IOM Multi-Country Bundibugyo Ebola Virus Disease Outbreak Situation Report No. 31 (7 - 13 December 2026)",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/iom-multi-country-bundibugyo-ebola-virus-disease-outbreak-situation-report-no-31-7-13-december-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: International Organization for Migration Please refer to the attached file. Across affected and priority preparedness countries, IOM has supported 292 points of entry (PoEs) and points of control (PoCs) as part of its regional border-health and mobility response. Support extends beyond traveller screening to include disease surveillance and alert management, risk communication and community engagement, frontline capacity strengthening, infection ",
+      "published": "2026-12-18T15:26:46+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:11:29+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:09:57+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:08:28+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:07:09+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:05:25+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026",
-      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "published": "2026-12-17T14:03:22+00:00",
+      "title": "Mali: Compte-Rendu Cluster Éducation, décembre 2026 [Meeting Minutes]",
+      "url": "https://reliefweb.int/report/mali/mali-compte-rendu-cluster-education-decembre-2026-meeting-minutes",
+      "summary": "Country: Mali Sources: Education Cluster, Government of the Republic of Mali, Save the Children, UN Children's Fund Please refer to the attached file. Agenda 1. Suivi des recommandations de la dernière réunion ; 2. Présentation des données sur la fonctionnalité des écoles : mise à jour de novembre 2026 ; 3. Présentation des résultats préliminaires de l’enquête CCPM 2026 ; 4. Etat d’avancement du processus HNRP et présentation des chiffres clés actualisés ; 5. Divers : Rapportage des réalisations",
+      "published": "2026-12-18T14:10:29+00:00",
       "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "published": "2026-12-17T15:55:52+00:00",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "published": "2026-12-18T14:43:54+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Five countries to receive first ever payouts from UN climate fund",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-      "published": "2026-12-17T16:38:34+00:00",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+      "published": "2026-12-18T01:30:09+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "published": "2026-12-17T14:42:20+00:00",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "published": "2026-12-18T07:05:36+00:00",
       "score": 10
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "2026 expected to be UK's warmest year on record, Met Office says",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-      "published": "2026-12-17T00:51:09+00:00",
+      "title": "At least 13 killed by mudslide in Peruvian Andes",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "published": "2026-12-17T20:51:07+00:00",
       "score": 10
     },
     {
@@ -376,39 +367,48 @@
       "score": 10
     },
     {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Security Council LIVE: Bringing peacekeepers’ killers to justice",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169024",
+      "summary": "Nearly 4,500 UN peacekeepers have lost their lives in service since 1948 – four just on Wednesday due to Israeli fire in the Golan. But bringing those who deliberately target Blue Helmets to justice remains an uphill struggle. Six months after the Security Council unanimously called for stronger action, council members are meeting in New York to take stock of progress and the obstacles still in the way. Follow live meeting coverage below.",
+      "published": "2026-12-17T12:00:00+00:00",
+      "score": 10
+    },
+    {
       "source": "NASA Breaking News",
       "category": "Wissenschaft",
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "url": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "summary": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
-      "published": "2026-12-16T23:03:19+00:00",
+      "title": "EIC: Earth Science Technology Office",
+      "url": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "summary": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
+      "published": "2026-12-18T16:00:00+00:00",
+      "score": 10
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a […]",
+      "published": "2026-12-18T15:23:15+00:00",
+      "score": 10
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires […]",
+      "published": "2026-12-18T15:22:12+00:00",
       "score": 10
     },
     {
       "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because…",
-      "published": "2026-12-16T14:10:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "published": "2026-12-16T13:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "published": "2026-12-15T08:24:23+00:00",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
+      "published": "2026-12-18T13:10:00+00:00",
       "score": 10
     }
   ]
