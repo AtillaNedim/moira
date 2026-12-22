@@ -1,37 +1,63 @@
 {
-  "generated_at": "2026-12-21T20:29:43.495987+00:00",
-  "date": "2026-12-21",
+  "generated_at": "2026-12-22T18:23:51.700220+00:00",
+  "date": "2026-12-22",
   "source_count": 45,
   "failed_sources": [
-    "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/",
-    "ReliefWeb: no element found: line 1, column 0"
+    "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
   ],
   "articles": [
     {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The",
+      "published": "2026-12-22T14:53:38+00:00",
+      "score": 17
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Madagascar Drought Assessment: DREF Operational (MDRMG028), 22 December 2026",
+      "url": "https://reliefweb.int/report/madagascar/madagascar-drought-assessment-dref-operational-mdrmg028-22-december-2026",
+      "summary": "Country: Madagascar Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. Description of the Event Date when the trigger was met 01-09-2026 What happened, where and when? The Grand Sud of Madagascar is facing an El Niño-aggravated drought on top of a chronic food and nutrition crisis. Météo Madagascar (DGM) forecasts a strong to very strong El Niño from October 2026 to February 2027, with below-normal rainfall, a delayed rainy season and abov",
+      "published": "2026-12-22T13:59:28+00:00",
+      "score": 17
+    },
+    {
       "source": "BBC World",
       "category": "Politik",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "published": "2026-12-21T15:54:41+00:00",
-      "score": 14
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+      "published": "2026-12-22T15:18:27+00:00",
+      "score": 15
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
-      "published": "2026-12-21T12:00:00+00:00",
-      "score": 14
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "China and EU criticise US move to restrict AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+      "published": "2026-12-22T14:38:28+00:00",
+      "score": 15
     },
     {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
-      "published": "2026-12-21T16:36:57+00:00",
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
+      "published": "2026-12-22T12:00:00+00:00",
+      "score": 15
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
+      "published": "2026-12-22T02:39:40+00:00",
       "score": 14
     },
     {
@@ -44,30 +70,21 @@
       "score": 14
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
-      "published": "2026-12-21T12:29:54+00:00",
-      "score": 14
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "published": "2026-12-21T18:35:49+00:00",
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
+      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+      "published": "2026-12-22T12:00:00+00:00",
       "score": 13
     },
     {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published": "2026-12-21T09:41:29+00:00",
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "published": "2026-12-22T17:31:20+00:00",
       "score": 13
     },
     {
@@ -80,22 +97,202 @@
       "score": 13
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-      "published": "2026-12-21T15:10:41+00:00",
-      "score": 13
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Houthis and Yemen government trade blame after strike kills 17",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+      "published": "2026-12-22T17:11:51+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Trump announces deal to sell Red Cross building to his library foundation",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+      "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+      "published": "2026-12-22T18:10:32+00:00",
+      "score": 12
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "summary": "Fighting in Sudan is spreading into Blue Nile State, drone strikes are killing civilians across the country and tensions with neighbouring Ethiopia are rising. The Security Council meets Monday as efforts to secure a ceasefire remain stalled and famine conditions persist in parts of the country. Follow our live meeting coverage.",
+      "published": "2026-12-21T12:00:00+00:00",
+      "score": 12
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+      "summary": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+      "published": "2026-12-21T16:36:57+00:00",
+      "score": 12
     },
     {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "published": "2026-12-21T11:30:25+00:00",
-      "score": 13
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \"Like previous models, Opus 5.6 and Sonnet 5.6",
+      "published": "2026-12-22T12:01:04+00:00",
+      "score": 12
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "World: UCPM and CEMS activations for wildfires: 2026 season overview - DG ECHO Daily Map | 22/12/2026",
+      "url": "https://reliefweb.int/map/world/ucpm-and-cems-activations-wildfires-2026-season-overview-dg-echo-daily-map-22122026",
+      "summary": "Country: World Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
+      "published": "2026-12-22T15:17:22+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "published": "2026-12-22T12:25:25+00:00",
+      "score": 11
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
+      "published": "2026-12-21T12:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+      "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+      "published": "2026-12-21T20:28:21+00:00",
+      "score": 11
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "published": "2026-12-22T10:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "published": "2026-12-22T17:42:41+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
+      "published": "2026-12-22T08:51:20+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+      "published": "2026-12-22T07:33:08+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use of application credentials used to access",
+      "published": "2026-12-22T02:28:11+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
+      "published": "2026-12-22T02:26:28+00:00",
+      "score": 11
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Cluster SLSC - Haiti: Rapport mensuel d'activités - Novembre 2026",
+      "url": "https://reliefweb.int/report/haiti/cluster-slsc-haiti-rapport-mensuel-dactivites-novembre-2026",
+      "summary": "Country: Haiti Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster Please refer to the attached file. En novembre, les alertes ETT 114, 115 et 116 de la Matrice de suivi des déplacements (DTM) de l'OIM ont recensé 8 539 personnes déplacées par les violences armées à Arcahaie, Cabaret, Saint-Marc et Port-au-Prince. 73 % d'entre elles sont hébergées en familles d'accueil. Les sept sites spontanés d'Arcahaie restent sans gestionnaire. La situation s'est fortement agg",
+      "published": "2026-12-22T14:25:36+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "published": "2026-12-22T12:57:35+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "published": "2026-12-22T16:41:08+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+      "published": "2026-12-22T12:47:13+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+      "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+      "published": "2026-12-22T18:05:19+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "published": "2026-12-22T09:11:43+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
+      "url": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales.",
+      "published": "2026-12-22T11:04:36+00:00",
+      "score": 10
     },
     {
       "source": "BBC Science",
@@ -104,313 +301,115 @@
       "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
       "summary": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
       "published": "2026-12-21T12:47:35+00:00",
-      "score": 12
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "published": "2026-12-21T18:09:44+00:00",
-      "score": 12
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "published": "2026-12-21T17:56:57+00:00",
-      "score": 12
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "published": "2026-12-21T17:59:27+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "published": "2026-12-21T14:53:39+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "European investigators to help Serbia establish cause of deadly explosion",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-      "published": "2026-12-21T13:08:30+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "published": "2026-12-21T19:12:03+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Winter storm threatens holiday travel in US",
-      "url": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
-      "summary": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
-      "published": "2026-12-21T18:03:26+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Famine projected in three areas of South Sudan by March",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
-      "summary": "Famine is projected to take hold in three areas of South Sudan’s Jonglei State by the end of March 2027, UN agencies warned on Monday, calling for an immediate increase in funding and unhindered humanitarian access.",
-      "published": "2026-12-21T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "summary": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-      "published": "2026-12-21T15:00:28+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
-      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \"TraderTraitor actors operated a fictitious company, 'CITA",
-      "published": "2026-12-21T07:27:23+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "published": "2026-12-21T18:58:37+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Greenland's PM says plan made in case he was seized by US",
-      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
-      "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-      "published": "2026-12-21T16:47:35+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
-      "url": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977.",
-      "published": "2026-12-21T13:01:36+00:00",
       "score": 10
     },
     {
       "source": "NASA Breaking News",
       "category": "Wissenschaft",
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-      "published": "2026-12-18T23:22:21+00:00",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "summary": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+      "published": "2026-12-22T15:57:10+00:00",
       "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that…",
-      "published": "2026-12-21T13:10:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-      "published": "2026-12-21T12:21:36+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "published": "2026-12-21T00:12:22+00:00",
-      "score": 9
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Storm to cause 'problems with Christmas travel' in the US",
-      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
-      "published": "2026-12-20T18:20:30+00:00",
-      "score": 9
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "More than a game: How basketball is helping young people find hope, belonging and a future",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169036",
-      "summary": "From the streets of Brooklyn to basketball courts around the world, the sport is offering young people something that can be hard to find: a sense of belonging, purpose and the confidence to face life's challenges. On World Basketball Day, the United Nations and basketball’s global governing body are joining forces to take that promise further.",
-      "published": "2026-12-21T12:00:00+00:00",
-      "score": 9
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "‘We need peace to stop Ebola’: WHO chief warns of violence in DR Congo",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169037",
-      "summary": "Violence in eastern Democratic Republic of the Congo (DRC) is putting lives at risk and undermining efforts to contain the Ebola outbreak, the head of the UN World Health Organization (WHO) warned earlier on Sunday, calling for an urgent halt to fighting so health workers can reach affected communities.",
-      "published": "2026-12-20T12:00:00+00:00",
-      "score": 9
     },
     {
       "source": "NASA Breaking News",
       "category": "Wissenschaft",
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "summary": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-      "published": "2026-12-21T19:56:24+00:00",
-      "score": 9
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+      "published": "2026-12-21T23:43:48+00:00",
+      "score": 10
+    },
+    {
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+      "published": "2026-12-21T21:27:20+00:00",
+      "score": 10
     },
     {
       "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-      "published": "2026-12-21T19:26:41+00:00",
-      "score": 9
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is…",
+      "published": "2026-12-22T13:10:00+00:00",
+      "score": 10
     },
     {
       "source": "MIT Technology Review",
       "category": "Technik",
-      "title": "The six worst technologies of 2026",
-      "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
-      "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
-      "published": "2026-12-21T10:00:00+00:00",
-      "score": 9
+      "title": "MIT Technology Review’s most popular stories of 2026",
+      "url": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/",
+      "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus. Before we dive into whatever 2027 may hold,…",
+      "published": "2026-12-22T10:00:00+00:00",
+      "score": 10
     },
     {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some…",
-      "published": "2026-12-17T13:10:00+00:00",
-      "score": 9
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "SUDAN Shelter and NFI Cluster Cash and Voucher Assistance Guidelines",
+      "url": "https://reliefweb.int/report/sudan/sudan-shelter-and-nfi-cluster-cash-and-voucher-assistance-guidelines-0",
+      "summary": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+      "published": "2026-12-22T14:04:49+00:00",
+      "score": 10
     },
     {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "Why is the world so worried about China’s control of rare earths?",
-      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides…",
-      "published": "2026-12-17T11:00:00+00:00",
-      "score": 9
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Sudan Winterization Guidance November 2026",
+      "url": "https://reliefweb.int/report/sudan/sudan-winterization-guidance-november-2026",
+      "summary": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+      "published": "2026-12-22T14:02:47+00:00",
+      "score": 10
     },
     {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "published": "2026-12-17T09:40:09+00:00",
-      "score": 9
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Sudan ESK Standardization Guidelines November 2026",
+      "url": "https://reliefweb.int/report/sudan/sudan-esk-standardization-guidelines-november-2026",
+      "summary": "Country: Sudan Source: Shelter Cluster Please refer to the attached file.",
+      "published": "2026-12-22T14:01:18+00:00",
+      "score": 10
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-      "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
-      "published": "2026-12-21T11:30:00+00:00",
-      "score": 9
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-      "published": "2026-12-19T07:23:54+00:00",
-      "score": 9
-    },
-    {
-      "source": "Carbon Brief",
-      "category": "Umwelt",
-      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
-      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
-      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
-      "published": "2026-12-11T12:36:10+00:00",
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+      "published": "2026-12-22T17:58:06+00:00",
       "score": 9
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "published": "2026-12-21T13:26:08+00:00",
-      "score": 8
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+      "published": "2026-12-22T14:07:48+00:00",
+      "score": 9
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o?at_medium=RSS&at_campaign=rss",
-      "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-      "published": "2026-12-21T15:23:05+00:00",
-      "score": 8
+      "title": "India bans foreigners from joining anti-government protests",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "published": "2026-12-22T07:46:08+00:00",
+      "score": 9
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "How to spot the peak of the Ursid meteor shower this week",
-      "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
-      "summary": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
-      "published": "2026-12-21T15:00:51+00:00",
-      "score": 8
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Wales' longest drought in 20 years comes to an end",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Parts of the country were under drought status for a total of 148 days.",
-      "published": "2026-12-19T19:17:14+00:00",
-      "score": 8
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "The courage to speak out and defend human rights",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
-      "summary": "Empathy is what drives Marcela de Jesús Natalia, whose greatest aspiration is for a fair and inclusive society.",
-      "published": "2026-12-20T12:00:00+00:00",
-      "score": 8
+      "title": "At least 23 killed in second deadly mudslide in Peru",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes just five days after at least 25 people were killed in another landslide in the country.",
+      "published": "2026-12-22T17:43:13+00:00",
+      "score": 9
     }
   ]
 }
