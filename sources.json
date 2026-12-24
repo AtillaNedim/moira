@@ -1,11 +1,74 @@
 {
-  "generated_at": "2026-12-23T18:18:17.853617+00:00",
-  "date": "2026-12-23",
+  "generated_at": "2026-12-24T17:58:29.131003+00:00",
+  "date": "2026-12-24",
   "source_count": 45,
   "failed_sources": [
     "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
   ],
   "articles": [
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "India: Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions, Southasiadisasters.net, Issue No. 235 | October 2026",
+      "url": "https://reliefweb.int/report/india/indo-afro-lessons-extreme-heat-health-and-livelihood-actions-southasiadisastersnet-issue-no-235-october-2026",
+      "summary": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. Indo-Afro Lessons on Extreme Heat, Health, and Livelihood Actions Southasiadisasters.net, Issue No. 235 | October 2026 “India and Africa must join hands not only to protect their own citizens, but also to help build a safer, fairer, and more resilient world.” – Mihir R. Bhatt, All India Disaster Mitigation Institute (AIDMI), India The latest issue of southasiadisasters.net focuses on “Indo-Afro Less",
+      "published": "2026-12-24T13:19:31+00:00",
+      "score": 21
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "India: Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience, Southasiadisasters.net, Issue No. 236 | November 2026",
+      "url": "https://reliefweb.int/report/india/financing-learning-and-inclusive-heat-action-asia-local-innovation-scaled-resilience-southasiadisastersnet-issue-no-236-november-2026",
+      "summary": "Country: India Source: All India Disaster Mitigation Institute Please refer to the attached file. The All India Disaster Mitigation Institute (AIDMI) launched Issue No. 236 of southasiadisasters.net , titled “Financing, Learning and Inclusive Heat Action in Asia: From Local Innovation to Scaled Resilience,” on December 9, 2026, at Regional Humanitarian Partnership Week (RHPW) 2026 in Bangkok, Thailand, alongside the AIDMI–ALNAP–ADRRN session, “From Knowledge Co-creation to Knowledge Equality: Ad",
+      "published": "2026-12-24T14:00:43+00:00",
+      "score": 20
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Cabo Verde: Cape Verde | Floods: DREF Final Report (MDRCV005)",
+      "url": "https://reliefweb.int/report/cabo-verde/cape-verde-floods-dref-final-report-mdrcv005",
+      "summary": "Country: Cabo Verde Source: International Federation of Red Cross and Red Crescent Societies Please refer to the attached file. During the night of 10–11 August 2025, exceptionally intense rainfall associated with a tropical disturbance triggered severe flash floods and landslides across Cabo Verde. São Vicente and Santo Antão were the most severely affected islands. In São Vicente, particularly in low-lying communities of Mindelo, including Ribeira Bote and Ribeira de Julião, floodwaters inunda",
+      "published": "2026-12-24T13:26:56+00:00",
+      "score": 16
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+      "published": "2026-12-24T09:24:16+00:00",
+      "score": 15
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Sudan Humanitarian Fund (SHF): 2026 Eighth Reserve Allocation Strategy",
+      "url": "https://reliefweb.int/report/sudan/sudan-humanitarian-fund-shf-2026-eighth-reserve-allocation-strategy",
+      "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Nearly four years into the conflict, the people of Sudan face the world's largest humanitarian crisis, and in 2027 their resilience is being tested as never before. Some 34.3 million people will need assistance, and 3.5 million face catastrophic conditions. Families are being uprooted again and again by fighting and by the hunger that drought has deepened. Yet across Darfur, Kordofan ",
+      "published": "2026-12-24T16:06:14+00:00",
+      "score": 15
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+      "published": "2026-12-24T12:00:00+00:00",
+      "score": 14
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "published": "2026-12-24T09:24:19+00:00",
+      "score": 14
+    },
     {
       "source": "The Hacker News",
       "category": "Technik",
@@ -13,34 +76,106 @@
       "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
       "published": "2026-12-23T15:29:06+00:00",
-      "score": 16
+      "score": 14
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Haiti: Humanitarian partners call for US$60.1 million to help families trapped and displaced in Carrefour",
-      "url": "https://reliefweb.int/report/haiti/haiti-humanitarian-partners-call-us601-million-help-families-trapped-and-displaced-carrefour",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, 23 December 2026 – Humanitarian partners today launched a US$60.1 million Emergency Response Plan to deliver life-saving food, healthcare, water, sanitation and hygiene, shelter and protection to 184,000 people affected by the violence in Carrefour, where about 340,000 people need urgent help. The plan complements the Government's national emergency response and will b",
-      "published": "2026-12-23T14:18:07+00:00",
-      "score": 16
+      "title": "WFP Nigeria Situation Report, December 2026",
+      "url": "https://reliefweb.int/report/nigeria/wfp-nigeria-situation-report-december-2026",
+      "summary": "Country: Nigeria Source: World Food Programme Please refer to the attached file. KEY HIGHLIGHTS • Food security outcomes improved marginally following harvests due to increased food availability, although persistent insecurity and high food prices continue to constrain household access to food. • WFP continued to leverage lifesaving food assistance as a pathway towards longer-term recovery and resilience among vulnerable communities. • WFP used the 16 Days of Activism Against Gender-Based Violen",
+      "published": "2026-12-24T12:38:21+00:00",
+      "score": 14
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-      "published": "2026-12-23T13:37:26+00:00",
-      "score": 15
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published": "2026-12-24T12:52:12+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "published": "2026-12-24T14:53:43+00:00",
+      "score": 13
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
+      "published": "2026-12-24T12:00:00+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "published": "2026-12-24T16:02:30+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the",
+      "published": "2026-12-24T14:06:20+00:00",
+      "score": 13
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "UNICEF Democratic Republic of the Congo Humanitarian Situation Report No. 6 – Ebola Outbreak (Bundibugyo Virus), 30 November 2026",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/unicef-democratic-republic-congo-humanitarian-situation-report-no-6-ebola-outbreak-bundibugyo-virus-30-november-2026",
-      "summary": "Country: Democratic Republic of the Congo Source: UN Children's Fund Please refer to the attached file. Highlights Amid increasing insecurity, population displacement and restricted humanitarian access in several Ebola-affected provinces, UNICEF maintained an operational presence across 59 affected health zones, sustaining essential response activities through strengthened coordination, community-based surveillance and risk communication and community engagement (RCCE). UNICEF scaled up RCCE act",
-      "published": "2026-12-23T13:51:26+00:00",
-      "score": 15
+      "title": "DR Congo: RD Congo : Situation humanitaire dans la province du Sud-Kivu – rapport de situation #12, 24 décembre 2026",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-du-sud-kivu-rapport-de-situation-12-24-decembre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Les affrontements armés ont provoqué le déplacement de plus de 600 000 personnes dans les territoires de Kalehe, Walungu, Uvira, Fizi et Kabare, accentuant les besoins en protection, abris, alimentation et services essentiels ; • Plusieurs structures de santé ont été pillées dans le territoire de Kalehe, et le choléra progresse, avec 2 807 ",
+      "published": "2026-12-24T16:41:33+00:00",
+      "score": 13
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: République démocratique du Congo - Nord-Kivu : Aperçu des mouvements de populations au 31 octobre 2026",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-apercu-des-mouvements-de-populations-au-31-octobre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Depuis janvier 2026, plus de 619 000 personnes ont été forcées de se déplacer dans la province du Nord-Kivu, portant le total à près de 1,2 million de personnes déplacées internes (PDI). Plus de 81 % des déplacements sont dus aux attaques et affrontements armés. Par ailleurs, 56 % des PDI sont hébergées dans les territoires de Masisi (474 714) et de B",
+      "published": "2026-12-24T12:26:08+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
+      "published": "2026-12-24T17:14:35+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "published": "2026-12-24T14:25:11+00:00",
+      "score": 12
+    },
+    {
+      "source": "MIT Technology Review",
+      "category": "Technik",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "published": "2026-12-24T10:00:00+00:00",
+      "score": 12
     },
     {
       "source": "The Hacker News",
@@ -49,16 +184,70 @@
       "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
       "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
       "published": "2026-12-23T16:50:51+00:00",
-      "score": 14
+      "score": 12
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "COLOMBIA: Impacto de la situación humanitaria entre enero y noviembre de 2026",
-      "url": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026",
-      "summary": "Country: Colombia Sources: El Equipo Humanitario País Colombia, UN Mine Action Service, UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Escalada del conflicto armado: más de 2,6 millones de personas afectadas y crecientes riesgos de protección. La intensificación del conflicto armado en Colombia dejó más de 2,6 millones de personas afectadas , un aumento del 62,5 % frente a 2025. El desplazamiento, confinamiento y control territorial de grupos armados pr",
-      "published": "2026-12-23T18:00:28+00:00",
-      "score": 14
+      "title": "DR Congo: RD Congo : Situation humanitaire dans la province d'Ituri – rapport de situation #12, 24 décembre 2026",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/rd-congo-situation-humanitaire-dans-la-province-dituri-rapport-de-situation-12-24-decembre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. FAITS SAILLANTS • Le regain de violences dans le territoire de Djugu contraint environ 80 000 personnes au déplacement, exacerbe les besoins humanitaires et restreint l’accès humanitaire ; • Les affrontements armés autour du site de déplacés de Plaine Savo, dans le territoire de Djugu, exposent près de 70 000 personnes déplacées à de graves risques de protec",
+      "published": "2026-12-24T16:44:17+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+      "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+      "published": "2026-12-24T16:58:08+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "published": "2026-12-24T12:35:23+00:00",
+      "score": 11
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
+      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "published": "2026-12-24T12:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+      "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
+      "published": "2026-12-23T12:00:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+      "published": "2026-12-24T06:32:03+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+      "published": "2026-12-23T19:36:16+00:00",
+      "score": 11
     },
     {
       "source": "The Hacker News",
@@ -67,88 +256,88 @@
       "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
       "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
       "published": "2026-12-23T15:43:25+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released",
-      "published": "2026-12-23T12:16:48+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
-      "published": "2026-12-23T08:06:55+00:00",
-      "score": 13
+      "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "World: Public Health Situation Analysis (PHSA) - Impact of El Nino in the European Region (21 December 2026)",
-      "url": "https://reliefweb.int/report/world/public-health-situation-analysis-phsa-impact-el-nino-european-region-21-december-2026",
-      "summary": "Country: World Source: World Health Organization Please refer to the attached file. This Public Health Situation Analysis summarizes the evolving health risks associated with El Niño 2026–2027 across the WHO European Region. It aims to support country-specific risk assessment, preparedness and anticipatory action, with particular attention to flooding, extreme cold, vulnerable populations, health-system readiness and the continuity of essential health services. Related Documents and Other Region",
-      "published": "2026-12-23T17:12:39+00:00",
-      "score": 13
+      "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire CWG – Prestataires de services financiers (PSF) – 15 Décembre 2026",
+      "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-cwg-prestataires-de-services-financiers-psf-15-decembre-2026",
+      "summary": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les acteurs humanitaires. Cette réunion ordinaire avec les prestataires de services financiers (PSF) a réuni les partenaires du CWG et les PSF autour de la cartographie de couverture des PSF, du point sur les financements du Fond",
+      "published": "2026-12-24T17:00:41+00:00",
+      "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Tchad: BILAN DE LA RÉPONSE HUMANITAIRE janvier - septembre 2026",
-      "url": "https://reliefweb.int/report/chad/tchad-bilan-de-la-reponse-humanitaire-janvier-septembre-2026",
-      "summary": "Country: Chad Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Les neuf premiers mois de 2026 ont été marqués par la persistance des crises humanitaires au Tchad, notamment la poursuite des arrivées de réfugiés et de retournés du Soudan, l’insécurité alimentaire et nutritionnelle, les déplacements de populations dans la province du Lac, les aléas climatiques et l’épidémie de choléra. Malgré un environnement opérationnel complexe et des ressources ",
-      "published": "2026-12-23T14:32:55+00:00",
-      "score": 13
+      "title": "Haiti: GTTM/CWG - Compte rendu de la réunion ordinaire du CWG – 10 Décembre 2026",
+      "url": "https://reliefweb.int/report/haiti/gttmcwg-compte-rendu-de-la-reunion-ordinaire-du-cwg-10-decembre-2026",
+      "summary": "Country: Haiti Source: World Food Programme Please refer to the attached file. Le Groupe de Travail sur les Transferts Monétaires en Haïti (GTTM/CWG) est un groupe de coordination humanitaire chargé d’organiser, harmoniser et améliorer l’assistance monétaire fournie par les acteurs humanitaires. Cette réunion ordinaire, la dernière de l’année 2026, a réuni les partenaires autour du suivi des points d’action, de trois présentations (ICSM de REACH, analyse de la fonctionnalité des marchés du PAM, ",
+      "published": "2026-12-24T15:52:44+00:00",
+      "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Haiti: Haïti : les partenaires humanitaires lancent un plan d’urgence de 60,1 millions de dollars pour aider les familles bloquées et déplacées à carrefour",
-      "url": "https://reliefweb.int/report/haiti/haiti-les-partenaires-humanitaires-lancent-un-plan-durgence-de-601-millions-de-dollars-pour-aider-les-familles-bloquees-et-deplacees-carrefour",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Port-au-Prince, le 23 décembre 2026 – Les partenaires humanitaires ont lancé aujourd’hui un Plan de réponse d’urgence de 60,1 millions de dollars américains visant à fournir une assistance vitale en matière d’alimentation, de santé, d’eau, d’assainissement et d’hygiène, d’abris et de protection à 184 000 personnes touchées par les violences à Carrefour, où environ 340 000 personnes on",
-      "published": "2026-12-23T14:15:25+00:00",
-      "score": 13
+      "title": "Haiti: HTI VAM. Suivi des marches Juillet-Aout 2026",
+      "url": "https://reliefweb.int/report/haiti/hti-vam-suivi-des-marches-juillet-aout-2026",
+      "summary": "Country: Haiti Source: World Food Programme Please refer to the attached files. Le Programme alimentaire mondial des Nations Unies en Haïti (PAM Haïti) présente ce rapport de suivi des marchés couvrant la période de juillet à août 2026. Fondée sur des données recueillies auprès de 314 commerçants dans 71 marchés, cette analyse informe les acteurs humanitaires, les décideurs et le public sur l’évolution des prix, de la disponibilité des denrées alimentaires et du coût du panier alimentaire. Les r",
+      "published": "2026-12-24T15:13:34+00:00",
+      "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Haiti: Haïti - Plan de réponse d'urgence - Carrefour (décembre 2026)",
-      "url": "https://reliefweb.int/report/haiti/haiti-plan-de-reponse-durgence-carrefour-decembre-2026",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Depuis le 30 novembre 2026, Carrefour connaît une escalade marquée de la violence armée. Quelque 30 421 personnes ont fui leur foyer dans un contexte de dégradation marquée de la protection des populations, dont la sécurité est directement menacée par l'intensification des affrontements et les restrictions de mouvement. Des habitants de la commune qui tentaient de rejoindre les princi",
-      "published": "2026-12-23T13:56:30+00:00",
-      "score": 13
+      "title": "Occupied Palestinian Territory: 2026 Flash Appeal Response Monitoring (Reporting period: October 2026)",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/occupied-palestinian-territory-2026-flash-appeal-response-monitoring-reporting-period-october-2026",
+      "summary": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-24T13:54:41+00:00",
+      "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "published": "2026-12-23T12:36:17+00:00",
-      "score": 12
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "published": "2026-12-24T14:22:48+00:00",
+      "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "published": "2026-12-23T16:54:36+00:00",
-      "score": 12
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "published": "2026-12-24T11:29:05+00:00",
+      "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "published": "2026-12-23T15:26:37+00:00",
-      "score": 12
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+      "published": "2026-12-24T04:06:39+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "published": "2026-12-24T03:20:17+00:00",
+      "score": 10
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "published": "2026-12-24T13:07:54+00:00",
+      "score": 10
     },
     {
       "source": "BBC Science",
@@ -157,61 +346,43 @@
       "url": "https://www.bbc.co.uk/news/videos/cvwyy98zn3yeo?at_medium=RSS&at_campaign=rss",
       "summary": "Heavy rain, snowfall and flash flooding are all likely as the storm pushes east across the United States states during the Christmas travel period.",
       "published": "2026-12-22T19:30:55+00:00",
-      "score": 12
+      "score": 10
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169054",
-      "summary": "Relentless attacks are forcing hundreds of thousands of children in Ukraine to spend more of their childhood underground, where they learn, sleep and in some cases undergo surgery, the UN children’s agency (UNICEF) warned on Tuesday.",
-      "published": "2026-12-22T12:00:00+00:00",
-      "score": 12
+      "source": "NASA Breaking News",
+      "category": "Wissenschaft",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "published": "2026-12-24T10:00:00+00:00",
+      "score": 10
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Sudan CWG HNRP 2027-MPCA- CVA Overview",
-      "url": "https://reliefweb.int/report/sudan/sudan-cwg-hnrp-2027-mpca-cva-overview",
-      "summary": "Country: Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-      "published": "2026-12-23T15:55:26+00:00",
-      "score": 12
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+      "published": "2026-12-24T14:09:37+00:00",
+      "score": 10
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "DR Congo: République Démocratique du Congo - Épidémie de maladie à virus Ebola - Aperçu de la situation, semaine 51 - à la date du 20 décembre 2026",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-epidemie-de-maladie-virus-ebola-apercu-de-la-situation-semaine-51-la-date-du-20-decembre-2026",
-      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file.",
-      "published": "2026-12-23T14:56:02+00:00",
-      "score": 12
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Haiti: Ayiti: patnè imanitè yo lanse yon plan ijans pou 60,1 milyon dola ameriken pou ede fanmi ki bloke ak fanmi ki deplase nan kafou",
-      "url": "https://reliefweb.int/report/haiti/ayiti-patne-imanite-yo-lanse-yon-plan-ijans-pou-601-milyon-dola-ameriken-pou-ede-fanmi-ki-bloke-ak-fanmi-ki-deplase-nan-kafou",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Pòtoprens, 23 desanm 2026 – Patnè imanitè yo lanse jodi a yon Plan Repons Ijans ki mande 60,1 milyon dola ameriken pou bay 184 000 moun vyolans yo afekte nan komin Kafou, kote anviwon 340 000 moun bezwen èd ijan. Lajan sa ap pèmèt yo jwenn yon asistans vital nan domèn alimantasyon, swen sante, dlo, asenisman ak ijyèn, abri ak pwoteksyon. Plan sa a vin konplete repons ijans Gouvènman a",
-      "published": "2026-12-23T14:22:51+00:00",
-      "score": 12
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
+      "published": "2026-12-24T05:48:28+00:00",
+      "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
-      "published": "2026-12-23T10:54:54+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-      "published": "2026-12-23T08:04:26+00:00",
-      "score": 11
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "2026-12-24T16:40:54+00:00",
+      "score": 9
     },
     {
       "source": "BBC Science",
@@ -220,7 +391,7 @@
       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
       "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
       "published": "2026-12-23T12:54:11+00:00",
-      "score": 11
+      "score": 9
     },
     {
       "source": "UN News",
@@ -229,25 +400,7 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169061",
       "summary": "Fighting in Sudan’s Darfur, Kordofan and Blue Nile states continues to drive people away and cut entire communities off from all humanitarian aid, UN agencies said on Wednesday.",
       "published": "2026-12-23T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169046",
-      "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-      "published": "2026-12-22T12:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169043",
-      "summary": "More than 10 people have reportedly been killed and over 70 injured in attacks on the southeastern Ukrainian city of Zaporizhzhia over the past three days, the UN aid coordination office (OCHA) said on Monday.",
-      "published": "2026-12-21T12:00:00+00:00",
-      "score": 11
+      "score": 9
     },
     {
       "source": "MIT Technology Review",
@@ -256,160 +409,7 @@
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
       "published": "2026-12-23T17:00:00+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "published": "2026-12-23T12:56:04+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \"Add the ten media brands reached by November's Optimizely supply-chain attack,",
-      "published": "2026-12-23T11:41:17+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
-      "published": "2026-12-23T10:00:46+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 23/12/2026",
-      "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-23122026",
-      "summary": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
-      "published": "2026-12-23T15:17:22+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-      "published": "2026-12-23T16:02:19+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "published": "2026-12-23T08:03:46+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Dozens killed in second deadly mudslide in Peru in a week",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "published": "2026-12-23T10:18:51+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-      "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-      "published": "2026-12-23T01:18:57+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Mistletoe claims world record for its super-sized genome",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-      "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-      "published": "2026-12-23T06:00:05+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169064",
-      "summary": "“Peace is not a seasonal gesture,” Secretary-General António Guterres told reporters at UN Headquarters in New York on Wednesday, calling for an end to war as millions of people are living through conflict while others prepare to celebrate Christmas and the new year.",
-      "published": "2026-12-23T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "WHO congratulates Kenya on ending Ebola, but upholds need for vigilance",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169060",
-      "summary": "The World Health Organization (WHO) on Wednesday commended Kenya for being free of Ebola after completing 42 days without a confirmed case while underlining the need to remain alert amid ongoing transmission in the region.",
-      "published": "2026-12-23T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "summary": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
-      "published": "2026-12-22T22:28:49+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "summary": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
-      "published": "2026-12-22T21:57:06+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-      "published": "2026-12-22T20:29:55+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-      "published": "2026-12-23T17:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "published": "2026-12-23T17:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "The Download: Science’s existential AI crisis and the right to know",
-      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-      "published": "2026-12-23T13:10:00+00:00",
-      "score": 10
+      "score": 9
     }
   ]
 }
