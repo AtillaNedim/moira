@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T17:01:00.322889+00:00",
-  "date": "2026-12-26",
+  "generated_at": "2026-12-27T17:33:02.427239+00:00",
+  "date": "2026-12-27",
   "source_count": 45,
   "failed_sources": [
     "Nature: 503 Server Error: Backend is unhealthy for url: https://www.nature.com/nature.rss",
@@ -10,11 +10,20 @@
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
-      "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
-      "summary": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the Estero San Francisco and Río Mapocho (Anglo American Sur S.A. – Los Bronces Mine) Situation overview and impact Since 25 November, repeated discharges of mining-process solutions containing dissolved metals from Los Bronc",
-      "published": "2026-12-25T21:27:05+00:00",
-      "score": 18
+      "title": "Statement by the United Nations Resident and Humanitarian Coordinator in Sudan, Denise Brown, on escalation of conflict in Gedaref",
+      "url": "https://reliefweb.int/report/sudan/statement-united-nations-resident-and-humanitarian-coordinator-sudan-denise-brown-escalation-conflict-gedaref",
+      "summary": "Country: Sudan Sources: UN Office for the Coordination of Humanitarian Affairs, UN Resident and Humanitarian Coordinator in Sudan Please refer to the attached file. (Khartoum, 27 December 2026) An apparent escalation of conflict in the Sudan, Gedaref State, is a direct threat to the safety and wellbeing of the civilian population, in those areas. Over the past few days, thousands of civilians have fled the violence while the more than 55,000 refugees and 150,000 displaced people, who already liv",
+      "published": "2026-12-27T11:15:11+00:00",
+      "score": 17
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: IPC Acute Food Insecurity Analysis - September 2026 - September 2027",
+      "url": "https://reliefweb.int/report/afghanistan/afghanistan-ipc-acute-food-insecurity-analysis-september-2026-september-2027",
+      "summary": "Country: Afghanistan Source: Integrated Food Security Phase Classification Please refer to the attached file. Overview Afghanistan continues to face worsening acute food insecurity and malnutrition. The current analysis reports the highest acute malnutrition levels ever recorded for the period, and a deterioration in acute food insecurity since 2024. Economic pressures, declining purchasing power, limited livelihood opportunities, inflation, rising input costs due to the Middle East conflict, cr",
+      "published": "2026-12-27T10:14:47+00:00",
+      "score": 17
     },
     {
       "source": "ReliefWeb",
@@ -26,13 +35,49 @@
       "score": 17
     },
     {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "CHILE: Environmental Emergency – Los Bronces Mine, Chile - Situation Report N°2",
+      "url": "https://reliefweb.int/report/chile/chile-environmental-emergency-los-bronces-mine-chile-situation-report-ndeg2",
+      "summary": "Country: Chile Source: UN Resident Coordinator in Chile Please refer to the attached file. Situation Report N.º 2 Date: 24 December 2026 Reporting cut-off: Afternoon, 24 December 2026 Location: Metropolitan Region of Santiago, Chile Incident: Mining-related contamination of the Estero San Francisco and Río Mapocho (Anglo American Sur S.A. – Los Bronces Mine) Situation overview and impact Since 25 November, repeated discharges of mining-process solutions containing dissolved metals from Los Bronc",
+      "published": "2026-12-25T21:27:05+00:00",
+      "score": 16
+    },
+    {
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "summary": "As conflict, extreme weather, shrinking humanitarian assistance and challenges reaching people, deepen hunger across South Sudan, three women reveal the human cost of a crisis pushing families towards catastrophe.",
+      "published": "2026-12-27T12:00:00+00:00",
+      "score": 13
+    },
+    {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "published": "2026-12-26T13:05:14+00:00",
-      "score": 15
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "published": "2026-12-27T16:28:24+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "published": "2026-12-27T08:33:11+00:00",
+      "score": 11
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "published": "2026-12-27T09:13:58+00:00",
+      "score": 11
     },
     {
       "source": "BBC World",
@@ -41,60 +86,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
       "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
       "published": "2026-12-26T16:48:08+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "published": "2026-12-25T18:28:52+00:00",
-      "score": 13
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
-      "published": "2026-12-24T16:02:30+00:00",
-      "score": 13
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "South Sudan Humanitarian Update (1-22 December 2026)",
-      "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-update-1-22-december-2026",
-      "summary": "Countries: South Sudan, Democratic Republic of the Congo, Kenya Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Highlights A US$5 million allocation from the South Sudan Humanitarian Fund will provide emergency food assistance for 167,000 people to help avert famine in Jonglei State. At least 8.7 million people are projected to face Crisis or worse (IPC Phase 3 or above) from April to July 2027. In 2027, 11.7 million people will need humanitarian",
-      "published": "2026-12-24T19:17:08+00:00",
-      "score": 13
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "UN urges ratification of cybercrime treaty as threat grows",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
-      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
-      "published": "2026-12-24T12:00:00+00:00",
-      "score": 12
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
-      "published": "2026-12-26T16:14:23+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-      "published": "2026-12-24T14:53:43+00:00",
       "score": 11
     },
     {
@@ -107,48 +98,12 @@
       "score": 11
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
-      "published": "2026-12-24T12:00:00+00:00",
-      "score": 11
-    },
-    {
       "source": "The Hacker News",
       "category": "Technik",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "published": "2026-12-26T08:47:44+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "published": "2026-12-26T06:46:11+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "published": "2026-12-25T22:10:54+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "published": "2026-12-25T17:19:21+00:00",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+      "published": "2026-12-25T18:28:52+00:00",
       "score": 11
     },
     {
@@ -170,93 +125,75 @@
       "score": 11
     },
     {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
-      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-12-25T20:15:01+00:00",
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about",
+      "published": "2026-12-24T16:02:30+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
-      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-12-25T20:13:11+00:00",
+      "title": "Yemen SLSC Situation Update - 27 December 2026 - DTM Displacement Data",
+      "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-dtm-displacement-data",
+      "summary": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+      "published": "2026-12-27T08:39:59+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
-      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
-      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "published": "2026-12-25T20:11:57+00:00",
+      "title": "Yemen SLSC Situation Update - 27 December 2026 - RRM Displacement Data",
+      "url": "https://reliefweb.int/report/yemen/yemen-slsc-situation-update-27-december-2026-rrm-displacement-data",
+      "summary": "Country: Yemen Sources: CCCM Cluster, Shelter Cluster, Shelter, Land and Site Coordination Cluster, UN High Commissioner for Refugees Please refer to the attached file.",
+      "published": "2026-12-27T08:36:07+00:00",
       "score": 11
     },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
-      "title": "Haiti : violence and displacement in Carrefour and Port-au-Prince communes - Situation report no. 1 (as of 19 december 2026)",
-      "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-1-19-december-2026",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. About 30,421 people have been displaced in Carrefour and Port-au-Prince since 30 November, according to the International Organization for Migration (IOM). More than 90 per cent of the 612 public schools in Carrefour are reportedly closed, according to the United Nations Children’s Fund (UNICEF). Partners are scaling up their response: 1,700 tonnes of food mobilized by the World Food ",
-      "published": "2026-12-24T22:19:23+00:00",
-      "score": 11
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Haiti: HAÏTI : Violences et déplacements dans les communes de Carrefour et de Port-au-Prince – Rapport de situation n° 1 (au 19 décembre 2026)",
-      "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-1-au-19-decembre-2026",
-      "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Environ 30 421 personnes ont été déplacées à Carrefour et à Port-au-Prince depuis le 30 novembre, selo n l'Organisation internationale pour les migrations (OIM ). À Carrefour, plus de 90 pour cent des 612 écoles publiques seraient fermées, selon le Fonds des Nations Unies pour l'enfance (UNICEF). Les partenaires renforcent leur réponse : 1 700 tonnes de vivres mobilisées par le Progra",
-      "published": "2026-12-24T22:12:38+00:00",
+      "title": "Ecuador: ENOS - Lluvia e inundaciones - Flash Update No. 05 (al 26 de diciembre 2026)",
+      "url": "https://reliefweb.int/report/ecuador/ecuador-enos-lluvia-e-inundaciones-flash-update-no-05-al-26-de-diciembre-2026",
+      "summary": "Country: Ecuador Source: UN Country Team in Ecuador Please refer to the attached file. DESTACADOS Al menos 17 personas fallecieron por deslizamientos de tierra en Esmeraldas y Atacames tras las intensas lluvias del 24 y 25 de diciembre, según informó Roberto Luque, ministro de Infraestructura y Tecnología y presidente del Comité de Operaciones de Emergencia (COE) Nacional**. Las lluvias asociadas al fenómeno de El Niño continúan agravando la emergencia humanitaria en Ecuador**, con 372.017 perso",
+      "published": "2026-12-26T21:27:43+00:00",
       "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "published": "2026-12-26T15:19:58+00:00",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "published": "2026-12-27T13:34:38+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Japan's defence minister admits failures over soldier's death",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-      "published": "2026-12-26T05:10:00+00:00",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "published": "2026-12-27T16:09:39+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Bruce Willis' wife calls for US dementia registry",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
-      "published": "2026-12-25T21:01:04+00:00",
+      "title": "Beirut flights to resume after street protests stopped air travel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "published": "2026-12-27T09:18:03+00:00",
       "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Al Jazeera network banned from operating in Pakistan",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "published": "2026-12-26T07:05:51+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "US storm continues to disrupt holiday travel",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-      "published": "2026-12-26T15:12:08+00:00",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "published": "2026-12-26T20:45:16+00:00",
       "score": 10
     },
     {
@@ -269,12 +206,12 @@
       "score": 10
     },
     {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "published": "2026-12-24T10:00:00+00:00",
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "summary": "Countries must urgently raise awareness of the dangers of online fraud, recruitment and human trafficking and strengthen cooperation to combat these cross-border threats, the UN Office on Drugs and Crime (UNODC) said on Thursday.",
+      "published": "2026-12-24T12:00:00+00:00",
       "score": 10
     },
     {
@@ -289,19 +226,28 @@
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
-      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
-      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
-      "published": "2026-12-26T00:02:20+00:00",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "published": "2026-12-27T16:00:48+00:00",
       "score": 9
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "published": "2026-12-25T19:26:38+00:00",
+      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+      "published": "2026-12-27T15:37:15+00:00",
+      "score": 9
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "published": "2026-12-26T19:03:59+00:00",
       "score": 9
     },
     {
@@ -314,12 +260,12 @@
       "score": 9
     },
     {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "‘It is never the same work’: The field veterans behind the UN’s biggest emergency aid hub",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169068",
-      "summary": "The 22 people who run the largest of the UN’s five emergency aid depots, located in Dubai, include veterans of field operations around the world.",
-      "published": "2026-12-26T12:00:00+00:00",
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+      "published": "2026-12-24T14:53:43+00:00",
       "score": 9
     },
     {
@@ -334,27 +280,9 @@
     {
       "source": "UN News",
       "category": "Geopolitik",
-      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
-      "summary": "UN human rights chief Volker Türk said on Thursday he was “appalled” by a United States decision to remove Somali refugees who have not obtained permanent resident status, urging the US Administration to drop the plan.",
-      "published": "2026-12-24T12:00:00+00:00",
-      "score": 9
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169063",
-      "summary": "In the Ukrainian village of Mala Shesternia, in the Kherson region, five children have written letters to Saint Nicholas. Alongside the toys they have long dreamed of, they have asked for something that no parent can give them – an end to the war, so that they no longer have to be afraid.",
-      "published": "2026-12-24T12:00:00+00:00",
-      "score": 9
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "WHO supports national emergency medical teams in conflict-ravaged Yemen",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169071",
-      "summary": "As the conflict in Yemen grinds on, struggling healthcare services are to continue receiving urgently needed expert medical support across three governorates from the UN World Health Organization (WHO), the UN agency announced on Thursday.",
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "summary": "Despite the ongoing war, Sudan’s health ministry wrapped up on Thursday the launch of a second round of a polio vaccination campaign across 12 states to reach around 6.6 million children under age five, with support from the World Health Organization (WHO), the UN Children’s Fund (UNICEF) and partners.",
       "published": "2026-12-24T12:00:00+00:00",
       "score": 9
     },
@@ -365,6 +293,42 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169066",
       "summary": "At least 20 civilians were reportedly killed and more than 70 injured across Ukraine over the past day, as large-scale attacks hit the cities of Kyiv and Zaporizhzhia and hostilities continued in front-line areas, the UN aid coordination office (OCHA) said on Wednesday.",
       "published": "2026-12-23T12:00:00+00:00",
+      "score": 9
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
+      "published": "2026-12-26T08:47:44+00:00",
+      "score": 9
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "published": "2026-12-26T06:46:11+00:00",
+      "score": 9
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+      "published": "2026-12-25T22:10:54+00:00",
+      "score": 9
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "published": "2026-12-25T17:19:21+00:00",
       "score": 9
     },
     {
@@ -406,10 +370,46 @@
     {
       "source": "ReliefWeb",
       "category": "Krieg",
+      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (novembre 2026)",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-25T20:15:01+00:00",
+      "score": 9
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (octobre 2026)",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-25T20:13:11+00:00",
+      "score": 9
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: République démocratique du Congo - Nord Kivu : Présence opérationnelle - 3W (Qui fait quoi où) (septembre 2026)",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-nord-kivu-presence-operationnelle-3w-qui-fait-quoi-ou-septembre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-25T20:11:57+00:00",
+      "score": 9
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
       "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Novembre 2026)",
       "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-novembre-2026",
       "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
       "published": "2026-12-25T07:43:21+00:00",
+      "score": 9
+    },
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "DR Congo: République démocratique du Congo : Présence opérationnelle - 3W (Qui fait quoi où) (Octobre 2026)",
+      "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-presence-operationnelle-3w-qui-fait-quoi-ou-octobre-2026",
+      "summary": "Country: Democratic Republic of the Congo Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
+      "published": "2026-12-25T07:40:49+00:00",
       "score": 9
     }
   ]
