@@ -1,11 +1,22 @@
 {
-  "generated_at": "2026-12-31T19:08:54.240713+00:00",
-  "date": "2026-12-31",
+  "generated_at": "2027-01-01T19:08:58.431231+00:00",
+  "date": "2027-01-01",
   "source_count": 45,
   "failed_sources": [
+    "NASA Breaking News: 429 Client Error: Too Many Requests for url: https://www.nasa.gov/news-release/feed/",
+    "MIT Technology Review: not well-formed (invalid token): line 262, column 245",
     "Climate Home News: 403 Client Error: Forbidden for url: https://www.climatechangenews.com/feed/"
   ],
   "articles": [
+    {
+      "source": "ReliefWeb",
+      "category": "Krieg",
+      "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
+      "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027",
+      "summary": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. What is an El Niño event? El Niño is a climate phenomenon characterized by the periodic warming of sea surface temperatures in the central and eastern equatorial Pacific Ocean. This warming typically occurs every two to seven years and can last for several months. El Niño is part of the larger El Niño-Southern Oscillation (ENSO) climate pattern, which also includes its co",
+      "published": "2027-01-01T09:10:21+00:00",
+      "score": 20
+    },
     {
       "source": "ReliefWeb",
       "category": "Krieg",
@@ -13,7 +24,7 @@
       "url": "https://reliefweb.int/report/ukraine/update-382-iaea-director-general-statement-situation-ukraine",
       "summary": "Country: Ukraine Source: International Atomic Energy Agency The Zaporizhzhya Nuclear Power Plant (ZNPP) this week lost off-site power twice in one day, highlighting the growing vulnerability of the electricity grid the plant depends on for nuclear safety and security during the military conflict, IAEA Director General Rafael Mariano Grossi said. That vulnerability was also evident elsewhere in Ukraine: grid disruptions reduced output at the operating nuclear power plants (NPPs), and the Chornoby",
       "published": "2026-12-31T13:03:06+00:00",
-      "score": 19
+      "score": 17
     },
     {
       "source": "ReliefWeb",
@@ -22,16 +33,7 @@
       "url": "https://reliefweb.int/report/lebanon/statement-attributable-spokesperson-secretary-general-conclusion-unifils-mandate",
       "summary": "Country: Lebanon Source: Office of the UN Special Coordinator for Lebanon 31 December 2026 | Security Council Resolution 1701 Today, the United Nations Interim Force in Lebanon (UNIFIL) concludes its mandate. The Mission will now begin an orderly and safe drawdown and withdrawal, to be completed within one year, while undertaking the priority functions requested in Security Council resolutions 2790 (2025) and 2844 (2026). Since its establishment in 1978, UNIFIL has helped advance peace and stabi",
       "published": "2026-12-31T12:36:22+00:00",
-      "score": 19
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Middle East respiratory syndrome (MERS) - China",
-      "url": "https://reliefweb.int/report/china/middle-east-respiratory-syndrome-mers-china",
-      "summary": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration (NDCPA) of China has provided WHO with additional epidemiological, laboratory and exposure information on the three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV) infection, including one death, reported in Urumqi, Xinjiang China. According to information provided b",
-      "published": "2026-12-31T12:03:06+00:00",
-      "score": 19
+      "score": 17
     },
     {
       "source": "ReliefWeb",
@@ -40,7 +42,7 @@
       "url": "https://reliefweb.int/report/occupied-palestinian-territory/opt-humanitarian-situation-report-31-december-2026",
       "summary": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Key Highlights UN and humanitarian partners appeal for US$4.6 billion to assist 3 million people across the Occupied Palestinian Territory in 2027. In Gaza, since mid-December, rainstorms have affected thousands of families, with approximately 7,900 households affected by flooding across 63 displacement sites during the latest rainfall on 16-17 December. Only ",
       "published": "2026-12-31T12:41:21+00:00",
-      "score": 18
+      "score": 16
     },
     {
       "source": "ReliefWeb",
@@ -49,16 +51,7 @@
       "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh",
       "summary": "Country: Pakistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. The 2026 monsoon largely failed across Tharparkar and Umer Kot. Mirpur Khas Division (Tharparkar, Umer Kot and Mirpur Khas districts) received 144 mm of rain between June and September 2026, 66 per cent of the 1991–2020 average and the eleventh-driest season since 1981.¹ The deficit followed two above-average monsoons, during which many households had rebuilt herds and planted larg",
       "published": "2026-12-31T13:39:15+00:00",
-      "score": 17
-    },
-    {
-      "source": "MIT Technology Review",
-      "category": "Technik",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,…",
-      "published": "2026-12-29T10:00:00+00:00",
-      "score": 16
+      "score": 15
     },
     {
       "source": "ReliefWeb",
@@ -67,7 +60,88 @@
       "url": "https://reliefweb.int/report/mozambique/balama-cccm-community-consultation-report",
       "summary": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through its Camp Coordination and Camp Management (CCCM) programme, in coordination with the DisplacementTracking Matrix (DTM), conducted community consultations in Balama District, Cabo Delgado Province. The consultations aimed to assess the circumstances surrounding the recent displacement of households, doc",
       "published": "2026-12-31T17:58:22+00:00",
-      "score": 16
+      "score": 14
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "published": "2027-01-01T16:22:45+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published": "2027-01-01T04:10:27+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "published": "2026-12-31T20:15:31+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+      "published": "2027-01-01T12:47:33+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and",
+      "published": "2027-01-01T11:20:28+00:00",
+      "score": 13
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "published": "2027-01-01T02:03:26+00:00",
+      "score": 13
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "published": "2027-01-01T18:18:02+00:00",
+      "score": 12
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "2027-01-01T06:13:43+00:00",
+      "score": 12
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "published": "2027-01-01T07:02:29+00:00",
+      "score": 12
     },
     {
       "source": "The Hacker News",
@@ -76,16 +150,16 @@
       "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
       "published": "2026-12-31T11:54:01+00:00",
-      "score": 14
+      "score": 12
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "published": "2026-12-31T01:18:44+00:00",
-      "score": 14
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared first on Carbon Brief .",
+      "published": "2027-01-01T06:00:00+00:00",
+      "score": 12
     },
     {
       "source": "ReliefWeb",
@@ -94,7 +168,7 @@
       "url": "https://reliefweb.int/report/zambia/unicef-zambia-humanitarian-flash-update-no1-cholera-outbreak-24-december-2026",
       "summary": "Country: Zambia Source: UN Children's Fund Please refer to the attached file. Highlights By 17 December 2026, Zambia had reported 4,964 cumulative cholera cases and 111 deaths across 35 districts in eight provinces. Since the second update on 2 December, cases increased from 4,103 to 4,964 (+21.0%), deaths from 94 to 111 (+18.1%). And the 7-day average rose from 53 to 72 (+35.8%). indicating renewed acceleration tied to the startup of the rainy season. Of 111 deaths, 52 (47%) occurred in the com",
       "published": "2026-12-31T13:23:42+00:00",
-      "score": 14
+      "score": 12
     },
     {
       "source": "ReliefWeb",
@@ -103,34 +177,52 @@
       "url": "https://reliefweb.int/report/occupied-palestinian-territory/reported-impact-snapshot-gaza-strip-30-december-2026",
       "summary": "Country: occupied Palestinian territory Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. Disclaimer: Figures that are yet-to-be verified by the UN are attributed to their source. Casualty numbers have been provided by the Ministry of Health (MoH) and the Israeli authorities. The fatality breakdowns currently cited are those that the MoH in Gaza has fully identified as of 7 October 2026 out of the higher number of casualties they report. The",
       "published": "2026-12-31T12:42:47+00:00",
-      "score": 14
+      "score": 12
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "published": "2026-12-31T12:33:17+00:00",
-      "score": 13
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "published": "2027-01-01T17:12:38+00:00",
+      "score": 11
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "published": "2026-12-31T14:55:56+00:00",
-      "score": 13
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
+      "published": "2027-01-01T16:37:30+00:00",
+      "score": 11
     },
     {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "published": "2026-12-31T01:52:39+00:00",
-      "score": 13
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "published": "2027-01-01T15:42:07+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "published": "2027-01-01T11:30:00+00:00",
+      "score": 11
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Technik",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "published": "2027-01-01T06:54:38+00:00",
+      "score": 11
     },
     {
       "source": "ReliefWeb",
@@ -139,7 +231,7 @@
       "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-carrefour-and-port-au-prince-communes-situation-report-no-2-30-december-2026",
       "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. ore than 39,000 people (10,855 households) had been displaced as of 23 December, according to the International Organization for Migration (IOM). Humanitarian access to Carrefour remains severely restricted. The US$60.1 million Emergency Response Plan targets 184,000 affected people. In support, the Haiti Humanitarian Fund (HHF) has allocated $7.5 million, with priority given to natio",
       "published": "2026-12-31T17:44:14+00:00",
-      "score": 13
+      "score": 11
     },
     {
       "source": "ReliefWeb",
@@ -148,34 +240,34 @@
       "url": "https://reliefweb.int/report/haiti/haiti-violences-et-deplacements-dans-les-communes-de-carrefour-et-de-port-au-prince-rapport-de-situation-ndeg-2-au-30-decembre-2026",
       "summary": "Country: Haiti Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached file. Plus de 39 000 personnes déplacées (10 855 ménages) au 23 décembre selon l'Organisation International des Migrations (OIM). L’accès humanitaire à Carrefour demeure fortement restreint. Le plan de réponse d’urgence de $60,1M cible 184 000 personnes affectées. En appui, les Fonds humanitaire pour Haïti (HFF) a alloué $7,5 M en priorité aux organisations nationales et locales. Le Program",
       "published": "2026-12-31T13:44:57+00:00",
-      "score": 13
+      "score": 11
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-      "published": "2026-12-30T21:31:57+00:00",
-      "score": 12
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "published": "2027-01-01T02:43:08+00:00",
+      "score": 10
     },
     {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "summary": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
-      "published": "2026-12-30T19:21:39+00:00",
-      "score": 12
+      "source": "UN News",
+      "category": "Geopolitik",
+      "title": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169098",
+      "summary": "Escalating violence in Gedaref state, in the eastern part of Sudan, is taking a devastating toll on civilians and driving further displacement, the UN humanitarian coordination office, OCHA, said on Thursday.",
+      "published": "2026-12-31T12:00:00+00:00",
+      "score": 10
     },
     {
-      "source": "MIT Technology Review",
+      "source": "The Hacker News",
       "category": "Technik",
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
-      "published": "2026-12-31T10:00:00+00:00",
-      "score": 12
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"",
+      "published": "2027-01-01T05:47:13+00:00",
+      "score": 10
     },
     {
       "source": "The Hacker News",
@@ -184,43 +276,34 @@
       "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
       "published": "2026-12-31T08:51:31+00:00",
-      "score": 12
+      "score": 10
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-      "published": "2026-12-31T08:35:33+00:00",
-      "score": 11
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "published": "2027-01-01T11:47:07+00:00",
+      "score": 9
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "published": "2026-12-31T10:52:37+00:00",
-      "score": 11
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Former Liberia vice-president ordered back to prison over drug charges",
-      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-      "published": "2026-12-31T06:48:52+00:00",
-      "score": 11
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "published": "2027-01-01T01:08:55+00:00",
+      "score": 9
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "published": "2026-12-31T12:34:04+00:00",
-      "score": 11
+      "title": "Kashmir avalanches kill at least 72 people",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+      "published": "2027-01-01T18:29:39+00:00",
+      "score": 9
     },
     {
       "source": "UN News",
@@ -229,7 +312,7 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169096",
       "summary": "The UN human rights office denounced on Thursday the ongoing killings, forced displacement and rights violations in the Occupied Palestinian Territory, covering war-ravaged Gaza and the restive West Bank.",
       "published": "2026-12-31T12:00:00+00:00",
-      "score": 11
+      "score": 9
     },
     {
       "source": "UN News",
@@ -238,7 +321,7 @@
       "url": "https://news.un.org/feed/view/en/story/2026/12/1169085",
       "summary": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack by the United States on Cuba.",
       "published": "2026-12-29T12:00:00+00:00",
-      "score": 11
+      "score": 9
     },
     {
       "source": "The Hacker News",
@@ -247,7 +330,7 @@
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
       "published": "2026-12-31T15:17:26+00:00",
-      "score": 11
+      "score": 9
     },
     {
       "source": "The Hacker News",
@@ -256,61 +339,70 @@
       "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
       "published": "2026-12-31T08:48:35+00:00",
-      "score": 11
+      "score": 9
     },
     {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "published": "2026-12-31T02:17:50+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "published": "2026-12-31T01:14:13+00:00",
-      "score": 11
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
-      "published": "2026-12-30T11:42:48+00:00",
-      "score": 11
+      "source": "Carbon Brief",
+      "category": "Umwelt",
+      "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+      "url": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+      "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. … The post ‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks? appeared first on Carbon Brief .",
+      "published": "2026-12-11T12:36:10+00:00",
+      "score": 9
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "published": "2026-12-31T07:20:23+00:00",
-      "score": 10
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published": "2027-01-01T17:37:50+00:00",
+      "score": 8
     },
     {
       "source": "BBC World",
       "category": "Politik",
-      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
-      "published": "2026-12-31T10:11:44+00:00",
-      "score": 10
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "published": "2027-01-01T15:21:46+00:00",
+      "score": 8
+    },
+    {
+      "source": "BBC World",
+      "category": "Politik",
+      "title": "Truck explosion in New York City injures at least three",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+      "published": "2027-01-01T17:52:19+00:00",
+      "score": 8
     },
     {
       "source": "BBC Science",
       "category": "Wissenschaft",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "published": "2026-12-31T18:59:27+00:00",
-      "score": 10
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Search and rescue operations are taking place after avalanches struck a valley.",
+      "published": "2027-01-01T17:44:05+00:00",
+      "score": 8
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Meteor shower to light up sky",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Meteor shower lights up sky",
+      "published": "2027-01-01T06:39:03+00:00",
+      "score": 8
+    },
+    {
+      "source": "BBC Science",
+      "category": "Wissenschaft",
+      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+      "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+      "published": "2026-12-31T19:11:20+00:00",
+      "score": 8
     },
     {
       "source": "BBC Science",
@@ -319,97 +411,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
       "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
       "published": "2026-12-31T06:52:41+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "published": "2026-12-31T00:10:50+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC Science",
-      "category": "Wissenschaft",
-      "title": "Flooding and power outages as storms hit US coasts",
-      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
-      "summary": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel.",
-      "published": "2026-12-29T18:15:14+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Gaza farmers slowly return to damaged fields",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
-      "summary": "Farmers in the Gaza Strip are gradually bringing small areas of damaged cropland back to production despite extensive destruction of agricultural infrastructure during the Israel-Hamas war and continued restrictions on access to their land.",
-      "published": "2026-12-31T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "General Assembly adopts trimmed $3.39 billion budget for 2027",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169093",
-      "summary": "Amid continued reform efforts and financial constraints, the UN General Assembly adopted late Wednesday night a trimmed $3.39 billion budget for 2027 after its budget committee reached consensus following many late nights and “gruelling negotiations”.",
-      "published": "2026-12-31T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "UN News",
-      "category": "Geopolitik",
-      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
-      "summary": "At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a fresh call for action to save lives at sea.",
-      "published": "2026-12-31T12:00:00+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "summary": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
-      "published": "2026-12-30T20:20:27+00:00",
-      "score": 10
-    },
-    {
-      "source": "NASA Breaking News",
-      "category": "Wissenschaft",
-      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-      "url": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-      "summary": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
-      "published": "2026-12-30T19:07:59+00:00",
-      "score": 10
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Technik",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "published": "2026-12-30T15:18:58+00:00",
-      "score": 10
-    },
-    {
-      "source": "ReliefWeb",
-      "category": "Krieg",
-      "title": "Sudan Protection Cluster Flash Alert on Gedaref",
-      "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref",
-      "summary": "Country: Sudan Source: Protection Cluster Please refer to the attached file.",
-      "published": "2026-12-31T14:34:24+00:00",
-      "score": 10
-    },
-    {
-      "source": "BBC World",
-      "category": "Politik",
-      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-      "published": "2026-12-31T11:08:35+00:00",
-      "score": 9
+      "score": 8
     }
   ]
 }
